@@ -1,6 +1,5 @@
 <p>&nbsp;</p>
 <hr/>
-<h1>Freesteel u javi</h1>
 Kod u skladištu je podeljen na JFreesteel biblioteku (u direktorijumu /jfreesteel) i GUI aplikaciju eId Viewer koja koristi biblioteku (u direktorijumu /eidviewer). Tu je i Java aplet koji omogućava čitanje lične karte iz JavaScripta (u direktorijumu /eidapplet). Biblioteka i aplet su objavljeni pod GNU LGPLv3 slobodnom licencom. Aplikacija je objavljena pod GNU Affero GPLv3 licencom pošto koristi iText biblioteku.
 
 <br/>
@@ -46,19 +45,7 @@ Ako želite da pripomognete razvoj, evo nekih ideja:
 <p>&nbsp;</p>
 
 <hr/>
-<h1>Freesteel u pythonu</h1> 
-Python skriptica je <a href="http://blog.goranrakic.com/archives/2010/08/objava_citac_elektronske_licne_karte_za_gnulinuks.html">prethodila</a> biblioteci i programu u javi. Kod se održava u Git skladištu na Gitoriousu, a svoju kopiju pravite naredbom: git clone git://gitorious.org/freesteel/pyfreesteel.git.
-<p>&nbsp;</p>
 
-<h2>Ideje za dalji razvoj</h2>
-<ul>
-<li>Razdvojiti kod na biblioteku i terminalsku aplikaciju po ugledu na JFreesteel</li>
-<li>...</li>
-</ul>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-
-<hr/>
 <h1>Predlozi za druge eID projekte</h1>
 <ul> 
 <li>Implementirati digital identity provider preko PKI infrastrukture (OpenID, ili neki drugi federation login servis)</li>
