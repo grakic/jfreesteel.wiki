@@ -1,9 +1,9 @@
-Isečak iz prepiske e-poštom, da se ne izgubi.
+Isečak iz prepiske e-poštom, da se ne izgubi dok ne bude napisano nešto bolje.
 <p>&nbsp;</p>
 
-U subotu, 02. 07 2011. у 17:58 +0200, Goran Rakic piše:
+U subotu, 02. 07 2011. у 17:58 +0200, Goran Rakić piše:
 
-1) EidInfo klasa koja sadrži podatke očitane iz struktura sa kartice i javne
+1) EidInfo je klasa koja sadrži podatke očitane iz struktura sa kartice i javne
 metode za "formatirano" čitanje. Kada se napuni, instanca ove klase može
 da se koristi u drugim programima, npr. ispiše u terminal, baci na GUI formu
 ili PDF izveštaj.
@@ -18,25 +18,23 @@ Listener dobija EidCard objekat pa korisnik samo prosleđuje koji
 terminal želi da očita.
 
 
-Sample za u terminalu koristi samo (1) i (2): <a href="https://gitorious.org/freesteel/jfreesteel/blobs/master/lib/src/main/java/net/devbase/jfreesteel/sample/JFreesteel.java">lib/sample/JFreesteel.java</a>
+Primer jednostavnog programa u terminalu koristi samo (1) i (2): <a href="https://github.com/grakic/jfreesteel/blob/master/jfreesteel/src/main/java/net/devbase/jfreesteel/sample/JFreesteel.java">sample/JFreesteel.java</a> u jfreesteel/
 
-GUI aplikacija koristi i (3), tj. cela aplikacija je jedan listener: <a href="https://gitorious.org/freesteel/jfreesteel/blobs/master/viewer/src/main/java/net/devbase/jfreesteel/viewer/SerbianEidViewer.java">viewer/SerbianEdiViewer.java</a>
-
+GUI aplikacija koristi (3), tj. cela aplikacija je jedan listener: <a href="https://github.com/grakic/jfreesteel/blob/master/eidviewer/src/main/java/net/devbase/jfreesteel/viewer/EidViewer.java">EidViewer.java</a> u eidviewer/
 
 Nedostaje mi asinhroni interfejs u EidCard koji zapravo radi.
 
 Ideja je da metoda EidCard.readEidPhotoAsync() primi callback, pokrene
-novi thread, pročita sliku i cimne callback kada je sve gotovo. Međutim
+novu nit, pročita sliku i cimne callback kada je sve gotovo. Međutim
 card.beginExclusive() kod mene izgleda ne radi kao pravi mutex lock iako
 bi po dokumentaciji trebalo.
-
 
 Takođe u EidCard treba dodati metode za čitanje X509 sertifikata za el.
 potpis (ako postoji) i sertifikata za autentikaciju i intermediate MUPCA
 Gradjani koji se takođe nalazi na kartici.
 
 <hr/>
-<a href="http://codereview.appspot.com/4754047/">http://codereview.appspot.com/4754047/</a>
+Preneto sa <a href="http://codereview.appspot.com/4754047/">http://codereview.appspot.com/4754047/</a>:
 
 On 2011/07/17 20:24:08, fmil wrote:
 > Another improvement may be splitting this class into three parts -- since it
