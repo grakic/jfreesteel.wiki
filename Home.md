@@ -1,19 +1,18 @@
 <p>&nbsp;</p>
 <hr/>
 <h1>Freesteel u javi</h1>
-Kod u skladištu je podeljen na JFreesteel biblioteku (u direktorijumu /lib) i GUI aplikaciju SerbianEidViewer koja koristi biblioteku (u direktorijumu /viewer). Biblioteka je objavljena pod GNU LGPLv3 slobodnom licencom. Aplikacija je objavljena pod GNU Affero GPLv3 licencom.
+Kod u skladištu je podeljen na JFreesteel biblioteku (u direktorijumu /jfreesteel) i GUI aplikaciju eId Viewer koja koristi biblioteku (u direktorijumu /eidviewer). Tu je i Java aplet koji omogućava čitanje lične karte iz JavaScripta (u direktorijumu /eidapplet). Biblioteka i aplet su objavljeni pod GNU LGPLv3 slobodnom licencom. Aplikacija je objavljena pod GNU Affero GPLv3 licencom pošto koristi iText biblioteku.
 
 <br/>
 <img src="http://devbase.net/jfreesteel/screens/eidviewer1.png" />
 <br/>
 
-
-Zakpre možete poslati na e-adresu grakic@devbase.net ili kao merge request kroz <a href="http://gitorious.org/freesteel">Gitorious</a>, pogledati  stranicu [[GitWorkflow]]. Kod se održava u Git skladištu, a svoju kopiju pravite naredbom: <tt>git clone git://gitorious.org/freesteel/jfreesteel.git</tt>. Naredbom <tt>mvn install</tt> uz instalirane JDT i Maven u novom target/ direktorijumu ćete dobiti jfreesteel.jar paket biblioteke, serbianeidviewer.jar aplikaciju, a u direktorijumu serbianeidviewer-lib sve biblioteke koje aplikacija koristi. Pogledajte i [[CodeStyle]] i [[CodeReview]] za detalje o kodu.
+Zakpre možete poslati na e-adresu grakic@devbase.net ili kao pull request kroz <a href="https://github.com/grakic/jfreesteel">GitHub</a>, pogledati  stranicu [[GitWorkflow]]. Kod se održava u Git skladištu, a svoju kopiju pravite naredbom: <tt>git clone git://github.com/grakic/jfreesteel.git</tt>. Naredbom <tt>mvn install</tt> uz instalirane JDT i Maven u direktorijumu /jfreesteel/target ćete dobiti jfreesteel.jar paket biblioteke, a u /eidviewer/target eidviewer.jar aplikaciju sa njenim zavisnostima u /eidviewer/target/dependency/. Pogledajte i [[CodeStyle]] i [[CodeReview]] za detalje o kodu.
 <p>&nbsp;</p>
 
 <h2>Veb sajt</h2>
 Na adresi: <a href="http://devbase.net/jfreesteel/">http://devbase.net/jfreesteel/</a><br/>
-Slajdovi: <a href="http://www.slideshare.net/grakic/jfreesteel-itanje-elektronske-line-karte-u-javi">JFreesteel - čitanje elektronske lične karte u Javi</a>
+Slajdovi: <a href="https://speakerdeck.com/u/grakic/p/jfreesteel-citanje-elektronske-licne-karte-u-javi">JFreesteel - čitanje elektronske lične karte u Javi</a>
 
 <p>&nbsp;</p>
 
@@ -22,10 +21,10 @@ Ako želite da pripomognete razvoj, evo nekih ideja:
 <ul>
 <li>[[FreesteelApplet]] - pristup podacima sa lične karte iz veb aplikacija</li>
 <li>Dokumentovati nepoznate tagove <tt>0x628</tt> i <tt>0x629</tt> u strukturi adrese prebivališta, ako se oni uopšte koriste. Ako imate ove podatke zapisane u ličnoj karti pošaljite dopunu ili samo opišite gde je šta.</li>
-<li>Implementirati asinhroni neblokirajući interfejs za čitanje podataka čije naznake postoje u komentarisanom delu <a href="http://gitorious.org/freesteel/jfreesteel/blobs/master/lib/src/main/java/net/devbase/jfreesteel/EidCard.java">EidCard.java</a></li>
+<li>Implementirati asinhroni neblokirajući interfejs za čitanje podataka čije naznake postoje u komentarisanom delu <a href="https://github.com/grakic/jfreesteel/blob/master/jfreesteel/src/main/java/net/devbase/jfreesteel/EidCard.java">EidCard.java</a></li>
 <li>Testirati i ispraviti greške u slučaju kada se biblioteka koristi sa više ReaderListenera istovremeno. Ovo će verovatno zahtevati refaktorisanje u jednu nit koja pristupa kartici (neki card transmit queue) i listenere kao klijente. To bi trebalo da spreči sve blokade iako se i sada koristi beginExclusive/endExclusive u kodu i omogući propisnu implementaciju neblokirajućeg interfejsa. Takođe ovo je bitno za mogućnost poziva čitanja iz Runnable callbackova kada se implementira GUI aplikacija.</li>
-<li>Proveriti najbolji način za dodavanje palete alatki (engl. toolbar) u GUIPanel, za sada je to omogućeno nasleđivanjem panela i postavkom iz konstruktora. Primer postoji u komentarisanom delu <a href="http://gitorious.org/freesteel/jfreesteel/blobs/master/viewer/src/main/java/net/devbase/jfreesteel/viewer/SerbianEidViewer.java">SerbianEidViewer.java</a></li>
-<li>Završiti kod koji omogućava izvoz putanje X.509 sertifikata koji se nalazi u komentarisanom delu <a href="http://gitorious.org/freesteel/jfreesteel/blobs/master/lib/src/main/java/net/devbase/jfreesteel/EidCard.java">EidCard.java</a>. Proveriti još jednom da li se <a href="http://ca.mup.gov.rs/sertifikati.html">MUPCARoot</a> sertifikat nalazi negde na kartici. Videti najzgodniji način za lep prikaz sertifikata u viewer aplikaciji.</li>
+<li>Proveriti najbolji način za dodavanje palete alatki (engl. toolbar) u GUIPanel, za sada je to omogućeno nasleđivanjem panela i postavkom iz konstruktora. Primer postoji u EidViewerPanel konstrukturu u <a href="https://github.com/grakic/jfreesteel/blob/master/eidviewer/src/main/java/net/devbase/jfreesteel/viewer/EidViewer.java">EidViewer.java</a></li>
+<li>Završiti kod koji omogućava izvoz putanje X.509 sertifikata koji se nalazi u komentarisanom delu <a href="https://github.com/grakic/jfreesteel/blob/master/jfreesteel/src/main/java/net/devbase/jfreesteel/EidCard.java">EidCard.java</a>. Proveriti još jednom da li se <a href="http://ca.mup.gov.rs/sertifikati.html">MUPCARoot</a> sertifikat nalazi negde na kartici. Videti najzgodniji način za lep prikaz sertifikata u viewer aplikaciji.</li>
 <li>Završiti podršku za generisanje PDF-a sa izveštajem nalik na zvanični ČELIK, podrška za štampu i čitanje</li>
 <li>Omogućiti PAdES potpisivanje izveštaja na MS Windows kroz iText (korišćenjem zvaničnog CSP midlvera, za ostale sisteme trenutno nema rešenja). Potpisan izveštaj garantuje integritet, a korisnik samim potpisom potvrđuje autentičnost. Pri potpisu obavezan je prikaz podataka kako bi korisnik znao šta potpisuje.</li>
 <li>Napisati kod za proveru da li je lična karta istekla, i proveru validnosti i da li su sertifikati opozvani</li>
@@ -33,7 +32,7 @@ Ako želite da pripomognete razvoj, evo nekih ideja:
 <li>Pouzdana provera godišta na vebu bez otkrivanja identiteta. Pouzdan servis koji očitava LK kroz aplet i proverom potpisa podataka sa LK utvrđuje da je validna. Iako teorijski može, ovaj servis ne očitava identitet, a pozivaocu servisa samo saopštava status provere.</li>
 <li>Pronaći gde se čuva elektronski potpis podataka na ličnoj karti (verovatno PKCS7 format) i implementirati kontrolu tog potpisa iz biblioteke i aplikacije</li>
 <li>Sastaviti dokumentaciju o biblioteci, popularisati slobodnu biblioteku pod GNU LGPLv3 u domaćoj Java zajednici</li>
-<li>Napisati <a href="http://gitorious.org/freesteel/pages/EidCard">viki članak</a> koji dokumentuje strukturu podataka na kartici</li>
+<li>Napisati <a href="https://github.com/grakic/jfreesteel/wiki/EidCard">viki članak</a> koji dokumentuje strukturu podataka na kartici</li>
 <li>Ne bi bilo loše, ako je moguće naravno, da podaci mogu da se kopiraju; negde mi treba JMBG, pa da ga ne bih kucao selektujem JMBG iz GUIa i kopiram. Da iole znam programiranje, rado bih se uključio u projekta. -- <a href="http://blog.goranrakic.com/archives/2011/01/gui_za_citac_licne_karte_provirivanje.html">Neky</a></li>
 <li>…</li>
 </ul>
@@ -42,7 +41,7 @@ Ako želite da pripomognete razvoj, evo nekih ideja:
 
 <hr/>
 <h1>Freesteel u pythonu</h1> 
-Python skriptica je <a href="http://blog.goranrakic.com/archives/2010/08/objava_citac_elektronske_licne_karte_za_gnulinuks.html">prethodila</a> biblioteci i programu u javi. Kod se održava u Git skladištu, a svoju kopiju pravite naredbom: git clone git://gitorious.org/freesteel/pyfreesteel.git.
+Python skriptica je <a href="http://blog.goranrakic.com/archives/2010/08/objava_citac_elektronske_licne_karte_za_gnulinuks.html">prethodila</a> biblioteci i programu u javi. Kod se održava u Git skladištu na Gitoriousu, a svoju kopiju pravite naredbom: git clone git://gitorious.org/freesteel/pyfreesteel.git.
 <p>&nbsp;</p>
 
 <h2>Ideje za dalji razvoj</h2>
