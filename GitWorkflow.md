@@ -5,7 +5,7 @@ Za neke veće zakrpe može da se napravi posebna javna grana (git branch anikoli
 git commit bi trebalo da ide nakon svake logički vezane ispravke, jer to kasnije pravi jedini changelog koji imamo. Pre objavljivanja (push) moguće je sa git rebase -i zbiti (squash) više predaja u jednu.
 
 ### Literatura
-[Git documentation portal](http://git-scm.com/documentation)
-[Git community book](http://book.git-scm.com/)
-[Pro Git book](http://progit.org/book/)
-[Gitimmersion tutorial](http://gitimmersion.com/)
+[Git documentation portal](http://git-scm.com/documentation)<br>
+[Git community book](http://book.git-scm.com/)<br>
+[Pro Git book](http://progit.org/book/)<br>
+[Gitimmersion tutorial](http://gitimmersion.com/)<br>
