@@ -7,7 +7,11 @@ Kod u skladištu je podeljen na JFreesteel biblioteku (u direktorijumu /jfreeste
 <img src="http://devbase.net/jfreesteel/screens/eidviewer1.png" />
 <br/>
 
-Zakpre možete poslati na e-adresu grakic@devbase.net ili kao pull request kroz <a href="https://github.com/grakic/jfreesteel">GitHub</a>, pogledati  stranicu [[GitWorkflow]]. Kod se održava u Git skladištu, a svoju kopiju pravite naredbom: <tt>git clone git://github.com/grakic/jfreesteel.git</tt>. Naredbom <tt>mvn install</tt> uz instalirane JDT i Maven u direktorijumu /jfreesteel/target ćete dobiti jfreesteel.jar paket biblioteke, a u /eidviewer/target eidviewer.jar aplikaciju sa njenim zavisnostima u /eidviewer/target/dependency/. Pogledajte i [[CodeStyle]] i [[CodeReview]] za detalje o kodu.
+Zakpre možete poslati na e-adresu grakic@devbase.net ili kao pull request kroz <a href="https://github.com/grakic/jfreesteel">GitHub</a>, pogledati  stranicu [[GitWorkflow]]. Kod se održava u Git skladištu, a svoju kopiju pravite naredbom: <tt>git clone git://github.com/grakic/jfreesteel.git</tt>. Naredbom <tt>mvn install</tt> uz instalirane JDT i Maven u direktorijumu /jfreesteel/target ćete dobiti jfreesteel.jar paket biblioteke, a u /eidviewer/target eidviewer.jar aplikaciju sa njenim zavisnostima u /eidviewer/target/dependency/.
+
+Da biste uspešno kompajlirali eidapplet potrebno je da obezbedite lokalni Maven artifakt za vezu Java apleta i JavaScripta. Takođe potreban vam je sertifikat kojim se potpisuje aplet, a možete koristiti i samopotpisani sertifikat. Uputstva su u <a href="https://github.com/grakic/jfreesteel/blob/master/eidapplet/README.javascript">/eidapplet/README.javascript</a> i <a href="https://github.com/grakic/jfreesteel/blob/master/eidapplet/README.signing">/eidapplet/README.signing</a>. Pročitajte ih detaljno i kompajliranje neće biti komplikovano. Primer korišćenja apleta je dat u datoteci <a href="https://github.com/grakic/jfreesteel/blob/master/eidapplet/eidapplet-demo.html">/eidapplet/eidapplet-demo.html</a>.
+
+Pogledajte i [[CodeStyle]] i [[CodeReview]] za detalje o kodu.
 <p>&nbsp;</p>
 
 <h2>Veb sajt</h2>
