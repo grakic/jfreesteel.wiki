@@ -21,6 +21,15 @@ Na adresi: <a href="http://devbase.net/jfreesteel/">http://devbase.net/jfreestee
 
 <p>&nbsp;</p>
 
+<h2>Napomena o sigurnosti</h2>
+Čitanje lične karte ne treba da bude sredstvo autentifikacije, svaki haker može da priredi i pošalje proizvoljne podatke  aplikaciji ili da napravi i fizički duplikat kartice. Čitanje lične karte je pogodno za unos podataka, kada treba brzo i zgodno preneti podatke iz lične karte u neku aplikaciju.
+
+Integritet očitanih podataka moguće je proveriti proverom elektronskog potpisa koji bi trebalo da se nalazi na ličnoj karti. JFreesteel, kao ni zvanični Čelik API, ne omogućava ovu funkciju. Ovo se nalazi u spisku ideja za budući razvoj i bilo bi lepo kada bi bilo podržano u biblioteci.
+
+Autentifikacija korisnika može da se obavi pomoću para ključeva i nekvalifikovanog elektronskog sertifikata za autentikaciju koji se nalazi na ličnoj karti (tzv. prijava klijentskim sertifikatom). Postoji problem da se kod sadašnjih ličnih karata i ovaj privatni ključ može iskopirati van kartice. To je relativno mali rizik, ali ga treba biti svestan.
+
+Privatni ključ iz para ključeva koji odgovara kvalifikovanom elektronskom sertifikatu za elektronski potpis je bezbedno upisan na karticu, ali prema standardima njega ne treba koristiti za autentikaciju jer se tako korisnik može navesti da elektronski potpiše neki dokument mimo svoje volje.
+
 <h2>Ideje za dalji razvoj</h2>
 Ako želite da pripomognete razvoj, evo nekih ideja:
 <ul>
