@@ -68,6 +68,7 @@ SELECT returns FCP when used with P1=02 and P2=04
 
 ## READ BINARY output
 Command:
+
                       /- offset object (54) with 2 bytes offset
                       |     /- offset 0x00E4=228 bytes
     >  00 B1 00 00 04 54 02 00 E4 00
@@ -76,6 +77,7 @@ Command:
 
 
 Each reply begins with:
+
     /- discretionary data object (53)
     |  /- nested object 81
     |  |  /- length in bytes up to 0xE4=228 bytes (inc zero padding)
@@ -83,11 +85,13 @@ Each reply begins with:
 
 
 The first reply continues as:
+
     /- nesting 4F (aid), len 18 bytes
     |      /- aid, len 16 bytes
     78 12  4F 10 A0 00 00 00 77 01 08 00 07 00 00 FE 00 00 AD F2
 
 And based on a selected file continues as:
+
                      /- nesting part 1 mandatory data, len 312 bytes
                      |   /- >0x7F, len in next 0x82-0x80=2b, 312 = 0x0138
     01=              71  82 01 38    80 03 123     9F33 10 REPUBLIKA...
