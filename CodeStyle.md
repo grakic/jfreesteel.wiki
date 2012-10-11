@@ -22,8 +22,3 @@ Pasted from <a href="http://codereview.appspot.com/4754047/">http://codereview.a
    in parameter lists, just use normal indent.  Doing otherwise will
    cause formatting to break if any of the params or methods get
    refactored and renamed.
-
-
-<h2>Python</h2>
-
-<blockquote>Piše Mladen Mijatov:<br/>Ako jos uvek nemas neki predefinisan predlazem PEP 8, nekako je najlepsi za citanje (meni barem).</blockquote>
