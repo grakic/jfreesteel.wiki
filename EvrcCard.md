@@ -38,13 +38,13 @@ Raw digital signature is in the file named after same pattern with first digit E
 
 Custom file EF.Registration_D (D0 31) does not have digital signature and contains eVRC serial number.
 
-Custom extensions:
-C1: ograničenje promene vlasnika,
-C2: JMBG vlasnika,
-C3: JMBG korisnika,
-C4: nosivost vozila,
-C5: godina proizvodnje,
-C9: serijski broj saobraćajne dozvole
+Custom extensions:<br/>
+C1: ograničenje promene vlasnika,<br/>
+C2: JMBG vlasnika,<br/>
+C3: JMBG korisnika,<br/>
+C4: nosivost vozila,<br/>
+C5: godina proizvodnje,<br/>
+C9: serijski broj saobraćajne dozvole<br/>
 <br/><br/>
 
 
