@@ -56,6 +56,7 @@ C9: serijski broj saobraćajne dozvole
 
 ## SELECT output
 SELECT returns FCP when used with P1=02 and P2=04
+
            length       fd byte    name          shortEF  sec attr   lifecycle
     62 16  80 02 (3k)   82 01 01   83 02 D0 01   88 00    A1 04 ..   8A 01 05
     62 16  80 02 (2k)   82 01 01   83 02 D0 11   88 00    A1 04 ..   8A 01 05
