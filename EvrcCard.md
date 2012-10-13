@@ -119,3 +119,6 @@ And based on a selected file continues as:
 The best hack may be to skip the first 3 bytes (53 81 xx) and continue reading tags nested under application specific tags 71, 72, 73 and 74 up to the final length where there are no more tags.
 
 Note that there are nested tags, for example A1 len > A9 len > 83/84/85. TLV parser need to be smart enough to handle this. A basic naive implementation can go into every A* tag, and add use full tag path as a tag label. This will give tag A1:A9:83 which should be unique. The only exception is 4F inside 78, but we can start reading after the fixed size AID and continue until there are no more tag (skipping zero padding).
+
+Commons eID TLV Parser:
+<a href="http://code.google.com/p/commons-eid/source/browse/commons-eid-consumer/src/main/java/be/fedict/commons/eid/consumer/tlv/TlvParser.java">http://code.google.com/p/commons-eid/source/browse/commons-eid-consumer/src/main/java/be/fedict/commons/eid/consumer/tlv/TlvParser.java</a>
