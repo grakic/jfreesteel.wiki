@@ -38,6 +38,7 @@ Privatni ključ iz para ključeva koji odgovara kvalifikovanom elektronskom sert
 <h2>Ideje za dalji razvoj</h2>
 Ako želite da pripomognete razvoj, evo nekih ideja:
 <ul>
+<li><a href="https://github.com/grakic/jfreesteel/issues/1">Issue #1</a> Pronaći gde se čuva elektronski potpis podataka na ličnoj karti (verovatno PKCS7 format) i implementirati kontrolu tog potpisa iz biblioteke i aplikacije nalik na <a href="http://www.e-contract.be/sites/commons-eid/commons-eid-consumer/apidocs/be/fedict/commons/eid/consumer/BeIDIntegrity.html">Commons eID - BeIDIntegrity</a>.</li>
 <li>[[FreesteelApplet]] - pristup podacima sa lične karte iz veb aplikacija</li>
 <li>Dokumentovati nepoznate tagove <tt>0x628</tt> i <tt>0x629</tt> u strukturi adrese prebivališta, ako se oni uopšte koriste. Ako imate ove podatke zapisane u ličnoj karti pošaljite dopunu ili samo opišite gde je šta.</li>
 <li>Implementirati asinhroni neblokirajući interfejs za čitanje podataka čije naznake postoje u komentarisanom delu <a href="https://github.com/grakic/jfreesteel/blob/master/jfreesteel/src/main/java/net/devbase/jfreesteel/EidCard.java">EidCard.java</a></li>
@@ -49,7 +50,6 @@ Ako želite da pripomognete razvoj, evo nekih ideja:
 <li>Napisati kod za proveru da li je lična karta istekla, i proveru validnosti i da li su sertifikati opozvani</li>
 <li>Dodati funkcionalnost očitavanja nepovratno nepovezujućeg jedinstvenog identifikatora zasnovanog na JMBG polju: <tt>HMAC-SHA1(APP_PREFIX, JMBG)</tt>. Nepovratno nepovezujući jedinstveni identifikator može predstavljati zapis o građaninu unutar aplikacije, bez oktiravanja JMBG podatka.</li>
 <li>Pouzdana provera godišta na vebu bez otkrivanja identiteta. Pouzdan servis koji očitava LK kroz aplet i proverom potpisa podataka sa LK utvrđuje da je validna. Iako teorijski može, ovaj servis ne očitava identitet, a pozivaocu servisa samo saopštava status provere.</li>
-<li>Pronaći gde se čuva elektronski potpis podataka na ličnoj karti (verovatno PKCS7 format) i implementirati kontrolu tog potpisa iz biblioteke i aplikacije nalik na <a href="http://www.e-contract.be/sites/commons-eid/commons-eid-consumer/apidocs/be/fedict/commons/eid/consumer/BeIDIntegrity.html">Commons eID - BeIDIntegrity</a></li>
 <li>Sastaviti dokumentaciju o biblioteci, popularisati slobodnu biblioteku pod GNU LGPLv3 u domaćoj Java zajednici</li>
 <li>Napisati <a href="https://github.com/grakic/jfreesteel/wiki/EidCard">viki članak</a> koji dokumentuje strukturu podataka na kartici</li>
 <li>Ne bi bilo loše, ako je moguće naravno, da podaci mogu da se kopiraju; negde mi treba JMBG, pa da ga ne bih kucao selektujem JMBG iz GUIa i kopiram. Da iole znam programiranje, rado bih se uključio u projekta. -- <a href="http://blog.goranrakic.com/archives/2011/01/gui_za_citac_licne_karte_provirivanje.html">Neky</a></li>
