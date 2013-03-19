@@ -38,7 +38,7 @@ Privatni ključ iz para ključeva koji odgovara kvalifikovanom elektronskom sert
 <h2>Ideje za dalji razvoj</h2>
 Ako želite da pripomognete razvoj, evo nekih ideja:
 <ul>
-<li><a href="https://github.com/grakic/jfreesteel/issues/1">Issue #1</a> Pronaći gde se čuva elektronski potpis podataka na ličnoj karti (verovatno PKCS7 format) i implementirati kontrolu tog potpisa iz biblioteke i aplikacije nalik na <a href="http://www.e-contract.be/sites/commons-eid/commons-eid-consumer/apidocs/be/fedict/commons/eid/consumer/BeIDIntegrity.html">Commons eID - BeIDIntegrity</a>.</li>
+<li><a href="https://github.com/grakic/jfreesteel/issues/1">Issue #1</a> Pronaći gde se čuva elektronski potpis podataka na ličnoj karti (verovatno PKCS7 format) i implementirati kontrolu tog potpisa iz biblioteke i aplikacije. <a href="http://www.e-contract.be/sites/commons-eid/commons-eid-consumer/apidocs/be/fedict/commons/eid/consumer/BeIDIntegrity.html">Commons eID - BeIDIntegrity</a> ima i poseban API u kome čita podatke sa proverom, što je zanimljiv uz funkcije koje bi radile samo proveru.</li>
 <li>[[FreesteelApplet]] - pristup podacima sa lične karte iz veb aplikacija</li>
 <li>Dokumentovati nepoznate tagove <tt>0x628</tt> i <tt>0x629</tt> u strukturi adrese prebivališta, ako se oni uopšte koriste. Ako imate ove podatke zapisane u ličnoj karti pošaljite dopunu ili samo opišite gde je šta.</li>
 <li>Implementirati asinhroni neblokirajući interfejs za čitanje podataka čije naznake postoje u komentarisanom delu <a href="https://github.com/grakic/jfreesteel/blob/master/jfreesteel/src/main/java/net/devbase/jfreesteel/EidCard.java">EidCard.java</a></li>
