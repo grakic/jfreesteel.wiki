@@ -9,6 +9,7 @@
 * <a href="http://www.mup.gov.rs/cms_cir/dokumenta.nsf/registracija-citac-saobracajne.h">Official Microsoft Windows software download</a>
 * <a href="http://blog.goranrakic.com/archives/2011/07/citanje_saobracajne_dozvole_sa_cipom.html">Prvobitni zapis na blogu</a>
 * <a href="http://stackoverflow.com/questions/9513383/evrc-smart-cards">SO: eVRC smart cards</a>
+* <a href="http://stackoverflow.com/questions/14926559/can-not-select-file-on-iso-7816-4-smartcard">SO: ISO-7816-4 eVRC smartcard</a>
 <br/><br/>
 
 
