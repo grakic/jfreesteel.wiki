@@ -1,4 +1,4 @@
-U vezi sa najavom u medijima o novoj generaciji ličnih karti sa čipom, kao posmatrači sa strane bez ikakve obaveze sastavljamo spisak želja.
+_U vezi sa najavom u medijima o novoj generaciji ličnih karti sa čipom, kao posmatrači sa strane sastavljamo spisak želja._
 
 ## Interoperabilnost
 - Puna softverska podrška za Windows, Linux i Mac operativni sistem kako država građanima ne bi nametala izbor komercijalnog softvera
