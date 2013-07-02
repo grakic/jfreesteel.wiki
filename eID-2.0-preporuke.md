@@ -10,10 +10,11 @@ _U vezi sa najavom u medijima o novoj generaciji ličnih karti sa čipom, kao po
 - Bez Key escrow šeme za privatni ključ koji se koristi za **autentikaciju** (4.12.1 MUP CA CSP)
 - Sertifikati za elektronski potpis i autentikaciju treba da imaju različiti common name
 - Sertifikati izdati u skladu sa domaćim propisima i odgovarajućim RFC dokumentima (čuveni problem nula u serijskom broju)
-- Ažuriranje key usage u sertifikatima sa poljima qcStatement / policy / non-repudiation prema novim zahtevima
+- Ažuriranje key usage u sertifikatima sa poljima qcStatement / policy / non-repudiation prema novim zahtevima iz ETSI TS ...
 - Ukoliko drugi sertifikat nije kvalifikovan, treba da bude potpisan različitim sertifikatom izdavaoca od sertifikata kojim se potpisuju kvalifikovani sertifikati
 
 ## Ostalo
 - Mogućnost spajanja drugih ličnih e-dokumenata sa LK (zdravstvena,...)
 - Ostaviti mogućnost opoziva sertifikata za kvalifikovani potpis bez poništavanja dokumenta LK ako je već odlučeno da čip postane obavezan
+- Komunikacija preko beskontaktnog interfejsa mora biti zaštićena od prisluškivanja. Kartica i čitač na početku komunikacije treba da generišu simetrični ključ za šifrovanje.
 - Pregledati ima li drugih novosti u vezi [eIDAS](http://eur-lex.europa.eu/Notice.do?val=679649%3Acs) (Regulation on Electronic Identification and Trust Services), EU STORK LSP i reforme EU direktive 1999/93/EC.
