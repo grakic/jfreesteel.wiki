@@ -3,7 +3,6 @@ U vezi sa najavom u medijima o novoj generaciji ličnih karti sa čipom, kao pos
 ## Interoperabilnost
 - Puna softverska podrška za Windows, Linux i Mac operativni sistem kako država građanima ne bi nametala izbor komercijalnog softvera
 - Otvorena specifikacija zapisa podataka i komunikacije sa čipom LK preko kontaktnog i beskontaktnog interfejsa
-- 
 
 ## Ispravke grešaka
 - Dovoljno memorije da se oba privatna ključa generišu i čuvaju u zaštićenoj memoriji LK
