@@ -1,8 +1,16 @@
 _U vezi sa najavom u medijima o [novoj generaciji ličnih karti sa čipom](http://www.mup.gov.rs/cms_cir/saopstenja.nsf/saopstenja-MUP.h?OpenPage&ExpandSection=2#_Section2), kao posmatrači sa strane sastavljamo spisak želja. Ako bude zanimljivih predloga i malo volje, sadržaj bi trebalo oblikovati u formu pisma sa preporukama._
 
+**Alternativno**: Razmotriti promenu naslova dokumenta: _Lična karta 2.0 - Preporuke_.
+
 ## Interoperabilnost
-- Puna softverska podrška za Windows, Linux i Mac operativni sistem kako država građanima ne bi nametala izbor komercijalnog softvera
-- Otvorena specifikacija zapisa podataka i komunikacije sa čipom LK preko kontaktnog i beskontaktnog interfejsa
+- Podrška za operativne sisteme
+  - Država ne sme da građanima nameće izbor komercijalnog softvera.
+  - Omogućiti punu softversku podršku za Windows, Linux i Mac operativne sisteme
+    - **Alternativno**: Omogućiti punu softversku podršku za operativne sisteme sa više od x% (npr. 1%) rasprostranjenosti.
+- Specifikacija zapisa podataka i komunikacije sa čipom LK
+  - Specifikacija i preko kontaktnog i beskontaktnog interfejsa more biti otvorena.
+  - Specifikacija mora biti dovoljno detaljna da omogući nezavisni razvoj softvera ekvivalentnog onom koji izdaje MUP.
+  - Softver koji izdaje MUP ne sme biti neophodan za uspešnu upotrebu LK u bilo kom okruženju.
 
 ## Ispravke grešaka
 - Dovoljno memorije da se oba privatna ključa generišu i čuvaju u zaštićenoj memoriji LK
@@ -13,8 +21,16 @@ _U vezi sa najavom u medijima o [novoj generaciji ličnih karti sa čipom](http:
 - Ažuriranje key usage u sertifikatima sa poljima qcStatement / policy / non-repudiation prema novim zahtevima iz ETSI TS ...
 - Ukoliko drugi sertifikat nije kvalifikovan, treba da bude potpisan različitim sertifikatom izdavaoca od sertifikata kojim se potpisuju kvalifikovani sertifikati
 
-## Ostalo
-- Mogućnost spajanja drugih ličnih e-dokumenata sa LK (zdravstvena,...)
+## Bezbednost
 - Ostaviti mogućnost opoziva sertifikata za kvalifikovani potpis bez poništavanja dokumenta LK ako je već odlučeno da čip postane obavezan
-- Komunikacija preko beskontaktnog interfejsa mora biti zaštićena od prisluškivanja. Kartica i čitač na početku komunikacije treba da generišu simetrični ključ za šifrovanje.
+- Zaštita komunikacije preko beskontaktnog interfejsa
+  - Komunikacija mora biti zaštićena od prisluškivanja.
+  - Kartica i čitač na početku komunikacije treba da generišu simetrični ključ za šifrovanje.
+  - Mogućnost komunikacija preko beskontaktnog interfejsa bi trebala da bude opciona pri izdavanju LK.
+    - **Alternativno**: Mogućnost komunikacija preko beskontaktnog interfejsa može biti obavezma ukoliko korisnik može da uključi/isključi ovu mogućnost tokom korišćenja LK.
+
+## Ostalo
+- Mogućnost spajanja drugih ličnih e-dokumenata sa LK
+  - Inicijalno omogućiti integraciju postojećih e-dokumenata - zdravstvena knjižica i vozačka dozvola.
+  - Mogućnost naknadne integracije budućih e-dokumenata koji nisu postojali u trenutku izdavanja LK.
 - Pregledati ima li drugih novosti u vezi [eIDAS](http://eur-lex.europa.eu/Notice.do?val=679649%3Acs) (Regulation on Electronic Identification and Trust Services), EU STORK LSP i reforme EU direktive 1999/93/EC.
