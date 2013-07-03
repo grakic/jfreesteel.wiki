@@ -3,8 +3,7 @@ _U vezi sa najavom u medijima o [novoj generaciji ličnih karti sa čipom](http:
 ## Interoperabilnost
 - Podrška za operativne sisteme
   - Država ne sme da građanima nameće izbor komercijalnog softvera.
-  - Omogućiti punu softversku podršku za Windows, Linux i Mac operativne sisteme
-    - ~~**Alternativno**: Omogućiti punu softversku podršku za operativne sisteme sa više od x% (npr. 1%) rasprostranjenosti.~~ (Goran: Ovo je nemoguće praktično izmeriti. Može se dodati i aplikacija za mobilne uređaje sa NFC tehnologijom. Alternativa je da se insistira na otvorenoj specifikaciji, pa zainteresovana javnost može da razvija svoje sopstvene aplikacije kao što piše ispod za koje god platforme.) (Igor: Slažem se. U suštini, implementacija MUPa je opciona ako otvore specifikaciju.)
+  - Idealno bi bilo omogućiti punu softversku podršku za Windows, Linux i Mac operativne sisteme. Čista Java implementacija bi za jedan deo funkcionalnosti softvera za ličnu kartu mogla da obezbedi veliku prenosivost. Ukoliko za to nema kapaciteta, apsolutno je neophodno objaviti otvorenu specifikaciju po kojoj zainteresovana javnost može da razvija sopstvene aplikacije za bilo koju platformu (uključujući i mobilne platforme sa NFC podrškom: Windows Phone, Android, iOS).
 - Specifikacija zapisa podataka i komunikacije sa čipom LK
   - Specifikacija i preko kontaktnog i beskontaktnog interfejsa mora biti otvorena.
   - Specifikacija mora biti dovoljno detaljna da omogući nezavisni razvoj softvera ekvivalentnog onom koji izdaje MUP.
