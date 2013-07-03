@@ -4,9 +4,9 @@ _U vezi sa najavom u medijima o [novoj generaciji ličnih karti sa čipom](http:
 - Podrška za operativne sisteme
   - Država ne sme da građanima nameće izbor komercijalnog softvera.
   - Omogućiti punu softversku podršku za Windows, Linux i Mac operativne sisteme
-    - **Alternativno**: Omogućiti punu softversku podršku za operativne sisteme sa više od x% (npr. 1%) rasprostranjenosti.
+    - **Alternativno**: Omogućiti punu softversku podršku za operativne sisteme sa više od x% (npr. 1%) rasprostranjenosti. (Goran: Ovo je nemoguće praktično izmeriti. Jedino što se može dodati jeste aplikacija za mobilne uređaje sa NFC tehnologijom. Alternativa je da se insistira na otvorenoj specifikaciji, pa zainteresovana javnost može da razvija svoje sopstvene aplikacije kao što piše ispod.)
 - Specifikacija zapisa podataka i komunikacije sa čipom LK
-  - Specifikacija i preko kontaktnog i beskontaktnog interfejsa more biti otvorena.
+  - Specifikacija i preko kontaktnog i beskontaktnog interfejsa mora biti otvorena.
   - Specifikacija mora biti dovoljno detaljna da omogući nezavisni razvoj softvera ekvivalentnog onom koji izdaje MUP.
   - Softver koji izdaje MUP ne sme biti neophodan za uspešnu upotrebu LK u bilo kom okruženju.
 
@@ -25,7 +25,7 @@ _U vezi sa najavom u medijima o [novoj generaciji ličnih karti sa čipom](http:
   - Komunikacija mora biti zaštićena od prisluškivanja.
   - Kartica i čitač na početku komunikacije treba da generišu simetrični ključ za šifrovanje.
   - Mogućnost komunikacija preko beskontaktnog interfejsa bi trebala da bude opciona pri izdavanju LK.
-    - **Alternativno**: Mogućnost komunikacija preko beskontaktnog interfejsa može biti obavezma ukoliko korisnik može da uključi/isključi ovu mogućnost tokom korišćenja LK.
+    - **Alternativno**: Mogućnost komunikacija preko beskontaktnog interfejsa može biti obavezma ukoliko korisnik može da uključi/isključi ovu mogućnost tokom korišćenja LK. (Goran: Rekao bih da je ovo nepotrebna komplikacija. Zamisli kroz par godina šalter i građane koji bezuspešno trljaju karticu o čitač zaboravivši da su tamo nešto deaktivirali pri preuzimanju. Hipici uvek mogu da je isprže u mikrotalasnoj.)
 
 ## Ostalo
 - Mogućnost spajanja drugih ličnih e-dokumenata sa LK
