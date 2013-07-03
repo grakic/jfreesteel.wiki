@@ -22,6 +22,8 @@ Pored ovih već učinjenih propusta koji nisu smeli da se dogode, ukazujemo i na
 - Ukoliko drugi sertifikat nije kvalifikovan, treba da bude potpisan različitim sertifikatom izdavaoca od sertifikata kojim se potpisuju kvalifikovani sertifikati
 
 ## Bezbednost
+Na žalost, sve prednosti uvođenja novih ličnih karti ostale su u senci neobjašnjivog monopolskog pristupa, loše pripreme za procesa uvođenja i niza tehničkih grešaka. Umesto da diskusija krene putem ideja za inovacije na polju elektronskih usluga, ona je skliznula u pravcu neargumentovanih i haotičnih kritika svega što je novo. U takvoj raspravi se i nije mogao razdvojiti argument od paranoje, te nikakav kvalitetan ishod nije ni postignut.
+Pravovremenim otvaranjem teme bezbednosti želimo da se bavimo argumentima, realnim rešenjima i kritikom koja sistem može unaprediti na dobrobit svih.
 - Ostaviti mogućnost opoziva sertifikata za kvalifikovani potpis bez poništavanja dokumenta LK ako je već odlučeno da čip postane obavezan
 - Zaštita komunikacije preko beskontaktnog interfejsa
   - Komunikacija mora biti zaštićena od prisluškivanja.
