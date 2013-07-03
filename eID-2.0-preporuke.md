@@ -1,4 +1,4 @@
-_U vezi sa najavom u medijima o novoj generaciji ličnih karti sa čipom, kao posmatrači sa strane sastavljamo spisak želja. Ako bude volje, sadržaj bi trebalo oblikovati u formu pisma sa preporukama._
+_U vezi sa najavom u medijima o [novoj generaciji ličnih karti sa čipom](http://www.mup.gov.rs/cms_cir/saopstenja.nsf/saopstenja-MUP.h?OpenPage&ExpandSection=2#_Section2), kao posmatrači sa strane sastavljamo spisak želja. Ako bude volje, sadržaj bi trebalo oblikovati u formu pisma sa preporukama._
 
 ## Interoperabilnost
 - Puna softverska podrška za Windows, Linux i Mac operativni sistem kako država građanima ne bi nametala izbor komercijalnog softvera
