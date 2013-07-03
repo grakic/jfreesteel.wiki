@@ -1,0 +1,1 @@
+[Premešteno na stranicu „Lična karta 2.0: Preporuke“](https://github.com/grakic/jfreesteel/wiki/Li%C4%8Dna-karta-2.0:--Preporuke)
