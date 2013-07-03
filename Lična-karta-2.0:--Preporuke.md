@@ -9,6 +9,7 @@ Lične karte izdaje MUP kojeg finansiraju poreski obveznici. To je polazna tačk
   - Specifikacija i preko kontaktnog i beskontaktnog interfejsa mora biti otvorena.
   - Specifikacija mora biti dovoljno detaljna da omogući nezavisni razvoj softvera ekvivalentnog onom koji izdaje MUP.
   - Softver koji izdaje MUP ne sme biti neophodan za uspešnu upotrebu LK u bilo kom okruženju.
+  - Softver koji izdaje MUP mora biti rešenje otvorenog koda.
 
 ## Ispravke grešaka
 Uvođenje prve generacije ličnih karata sa čipom je prošlo sa mnogim problemima. Počevši od odsustva pravovremene edukacije službenika i javnosti u pogledu upotrebe lične karte, do izostanka opremanja državnih šaltera čitačima što je dovelo do brojnih konfliktnih situacija. Osim ovih veoma vidljivih problema, možda još bitniji su propusti u tehničkom delu implementacije. Prve količine ličnih karata su izdavane bez da je u njih pohranjen digitalni sertifikat - dokument neophodan za uključenje građana/ki u procese elektronske uprave. Kada su konačno uključili sertifikat, napravljena je nova greška, pa je sledeća količina imala neupotrebljive sertifikate.
