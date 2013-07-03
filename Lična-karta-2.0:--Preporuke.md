@@ -14,7 +14,7 @@ _U vezi sa najavom u medijima o [novoj generaciji ličnih karti sa čipom](http:
 - Ključevi sa minimalnom dužinom RSA modulusa 2048bita, kako je i bilo zahtevano starijim pravilnikom
 - Bez Key escrow šeme za privatni ključ koji se koristi za **autentikaciju** (4.12.1 MUP CA CSP)
 - Sertifikati za elektronski potpis i autentikaciju treba da imaju različiti common name
-- Sertifikati izdati u skladu sa domaćim propisima i odgovarajućim RFC dokumentima (čuveni problem nula u serijskom broju)
+- Sertifikati izdati u skladu sa domaćim propisima i odgovarajućim RFC dokumentima (poznati problem nula u serijskom broju)
 - Ažuriranje key usage u sertifikatima sa poljima qcStatement / policy / non-repudiation prema novim zahtevima iz ETSI TS ...
 - Ukoliko drugi sertifikat nije kvalifikovan, treba da bude potpisan različitim sertifikatom izdavaoca od sertifikata kojim se potpisuju kvalifikovani sertifikati
 
