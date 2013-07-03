@@ -11,6 +11,8 @@ Lične karte izdaje MUP kojeg finansiraju poreski obveznici. To je polazna tačk
   - Softver koji izdaje MUP ne sme biti neophodan za uspešnu upotrebu LK u bilo kom okruženju.
 
 ## Ispravke grešaka
+Uvođenje prve generacije ličnih karata sa čipom je prošlo sa mnogim problemima. Počevši od odsustva pravovremene edukacije službenika i javnosti u pogledu upotrebe lične karte, do izostanka opremanja državnih šaltera čitačima što je dovelo do brojnih konfliktnih situacija. Osim ovih veoma vidljivih problema, možda još bitniji su propusti u tehničkom delu implementacije. Prve količine ličnih karata su izdavane bez da je u njih pohranjen digitalni sertifikat - dokument neophodan za uključenje građana/ki u procese elektronske uprave. Kada su konačno uključili sertifikat, napravljena je nova greška, pa je sledeća količina imala neupotrebljive sertifikate.
+Pored ovih već učinjenih propusta koji nisu smeli da se dogode, ukazujemo i na druge probleme koje treba prevazići na vreme u sklopu nabavke novih količina ličnih karti.
 - Dovoljno memorije da se oba privatna ključa generišu i čuvaju u zaštićenoj memoriji LK
 - Ključevi sa minimalnom dužinom RSA modulusa 2048bita, kako je i bilo zahtevano starijim pravilnikom
 - Bez Key escrow šeme za privatni ključ koji se koristi za **autentikaciju** (4.12.1 MUP CA CSP)
