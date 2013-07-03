@@ -28,6 +28,5 @@ _U vezi sa najavom u medijima o [novoj generaciji ličnih karti sa čipom](http:
 
 ## Ostalo
 - Mogućnost spajanja drugih ličnih e-dokumenata sa LK
-  - Inicijalno omogućiti integraciju postojećih e-dokumenata - zdravstvena knjižica i vozačka dozvola.
-  - Mogućnost naknadne integracije budućih e-dokumenata koji nisu postojali u trenutku izdavanja LK.
+  - Inicijalno omogućiti integraciju postojećih i budućih e-dokumenata (više aplikacija u čipu sa odvojenom kontrolom pristupa): zdravstvena knjižica, vozačka dozvola,...
 - Pregledati ima li drugih novosti u vezi [eIDAS](http://eur-lex.europa.eu/Notice.do?val=679649%3Acs) (Regulation on Electronic Identification and Trust Services), EU STORK LSP i reforme EU direktive 1999/93/EC.
