@@ -1,7 +1,5 @@
 _U vezi sa najavom u medijima o [novoj generaciji ličnih karti sa čipom](http://www.mup.gov.rs/cms_cir/saopstenja.nsf/saopstenja-MUP.h?OpenPage&ExpandSection=2#_Section2), kao posmatrači sa strane sastavljamo spisak želja. Ako bude zanimljivih predloga i malo volje, sadržaj bi trebalo oblikovati u formu pisma sa preporukama._
 
-**Alternativno**: Razmotriti promenu naslova dokumenta: _Lična karta 2.0 - Preporuke_.
-
 ## Interoperabilnost
 - Podrška za operativne sisteme
   - Država ne sme da građanima nameće izbor komercijalnog softvera.
