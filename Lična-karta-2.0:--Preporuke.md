@@ -24,7 +24,7 @@ _U vezi sa najavom u medijima o [novoj generaciji ličnih karti sa čipom](http:
   - Komunikacija mora biti zaštićena od prisluškivanja.
   - Kartica i čitač na početku komunikacije treba da generišu simetrični ključ za šifrovanje.
   - Mogućnost komunikacija preko beskontaktnog interfejsa bi trebala da bude opciona pri izdavanju LK.
-    - **Alternativno**: Mogućnost komunikacija preko beskontaktnog interfejsa može biti obavezma ukoliko korisnik može da uključi/isključi ovu mogućnost tokom korišćenja LK. (Goran: Rekao bih da je ovo nepotrebna komplikacija. Zamisli kroz par godina šalter i građane koji bezuspešno trljaju karticu o čitač zaboravivši da su tamo nešto deaktivirali pri preuzimanju. Hipici uvek mogu da je isprže u mikrotalasnoj.)
+    - **Alternativno**: Mogućnost komunikacija preko beskontaktnog interfejsa može biti obavezma ukoliko korisnik može da uključi/isključi ovu mogućnost tokom korišćenja LK. (Goran: Rekao bih da je ovo nepotrebna komplikacija. Zamisli kroz par godina šalter i građane koji bezuspešno trljaju karticu o čitač zaboravivši da su tamo nešto deaktivirali pri preuzimanju. „Hipici“ uvek mogu da je isprže u mikrotalasnoj.)
 
 ## Ostalo
 - Mogućnost spajanja drugih ličnih e-dokumenata sa LK
