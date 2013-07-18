@@ -52,12 +52,13 @@ Pravovremenim otvaranjem teme bezbednosti želimo da se bavimo argumentima, real
 
 ### Čip
 - Omogućava skladištenje promenljivih podataka kao što su adresa stanovanja, što produžava realni rok važenja LK što je i finansijska ušteda, ali i ušteda u pogledu opterećenja birokratije. Omogućava skladištenje otiska prsta što može biti alternativa štampanju istog na samoj kartici, ukoliko taj podatak bude i dalje obavezno uskladišten.
+- Omogućava skladištenje više e-dokumenata (saobračajna, vozačka, zdravstvena, ...) na jednoj fizičkoj kartici. Ovo je prilika za veliku uštedu građanskih sredstava, ali takođe za sobom povlači uvođenje sigurnosnih protokola koji bi na odgovarajući način zaštitili privatnost raznorodnih podataka prema različitim institucijama.
 
 ### Digitalni sertifikat
-- Pruža zamenu za fizički potpis građana/ki. Pravi efekat ove izmene jeste tolikog obima da ga nije moguće na odgovarajući način zamisliti. Jednostavno, svaki poslovni proces koji uključuje fizički potpis će moći da se ubrza i prostorno i vremenski dislocira što će povećati domet samog procesa i u njega uneti nove mogućnosti. Šire prihvatanje sertifikata će dovesti i do pojave novih usluga, kako na relaciji građanin/ka-država, tako i na relaciji ka poslovnom sektoru.
+- Pruža zamenu za fizički potpis građana/ki. Pravi efekat ove izmene jeste tolikog obima da ga nije moguće na odgovarajući način zamisliti. Jednostavno, svaki poslovni proces koji uključuje fizički potpis će moći da se ubrza, ali i prostorno i vremenski dislocira, što će povećati domet samog procesa i u njega uneti nove mogućnosti. Šire prihvatanje sertifikata će dovesti i do pojave novih usluga, kako na relaciji građanin/ka-država, tako i na relaciji ka poslovnom sektoru.
 
 ### Beskontaktno čitanje
-- Da bi se prva verzija LK očitala, neophodan je čitač. Iako on nije veliko finansijsko opterećenje, praktično to jeste prepreka, a takođe i zahteva prisutnost, odnosno posedovanje, računara. Treba imati i na umu da će nova generacija LK imati rok važenja 10 godina, a da će u tom periodu većina građana/ki imati u svom posedu pametni telefon ili tablet sa podrškom za beskontaktnu komunikaciju. Ako LK ne budu podržavale ovaj vid komunikacije, to će u budućnosti predstavljati prepreku široj implementaciji, odnosno doprineće usporavanju procesa.
+- Da bi se prva verzija LK očitala, neophodan je čitač. Iako on nije veliko finansijsko opterećenje, praktično to jeste prepreka, a takođe i zahteva prisutnost, odnosno posedovanje, računara. Treba imati i na umu da će nova generacija LK imati rok važenja 10 godina, a da će u tom periodu većina građana/ki imati u svom posedu pametni telefon ili tablet sa podrškom za beskontaktnu komunikaciju. Ako LK ne budu podržavale ovaj vid komunikacije, to će u budućnosti predstavljati prepreku široj implementaciji, odnosno doprineće dodatnom usporavanju procesa.
 
 ## Mane
 
@@ -65,11 +66,12 @@ Pravovremenim otvaranjem teme bezbednosti želimo da se bavimo argumentima, real
 - Protivnici posedovanja LK sa čipom u većini slučajeva, nakon detaljnije stručno-tehničke rasprave, dođu do stava da jednostavno žele da zadrže svoje pravo da odbiju čip. S tehničkog aspekta, sam čip nije problem, ali izostanak poverenja ka celom državnom aparatu dovodi do straha. Ovome naravno doprinosi i izostanak transparentnosti pri uvođenja LK, nespretno uvođenje, mnogobrojne tehničke greške koje su se dešavale, kao i monopolski pristup ka softverskoj podršci i zatvorenost samog koda i specifikacije.
 
 ### Digitalni sertifikat
-- 
+Kada se razgovara o sertifikatu, treba imati na umu da **sertifikata u LK ima dva**. Jedan se koristi za potpisivanje, a drugi za prijavu na sajtove kao što je portal e-Uprave. Sertifikat za potpisivanje koristi sve sigurnosne mehanizme koji ga čine bezbednim za upotrebu, ali to nije slučaj sa drugim.
+- Sertifikat za prijavu na sajtove nije pokriven ni jednim Zakonom i samim tim nema nikakvu pravnu težinu. U suštini, on se svodi na prostu alternativu korisničkom imenu i lozinci. Dodatno, on nije uskladišten na bezbedan način i njegovo korišćenje je podložno zloupotrebi. Preporuke sadržane u ovom dokumentu se osvrću na ovaj propust.
 
 ### Beskontaktno čitanje
 - Za beskontaktnu identifikaciju nije neophodno svesno učešće vlasnika. U praksi je očitavanje LK moguće sa odaljenosti od 2cm. U laboratorijskim uslovima do 15cm, što može prerasti u svakodnevne uslove tokom roka važenja LK od 10 godina.
 - Za bezbednu beskontaktnu komunikaciju neophodno je koristiti zaštićen protokol, u suprotnom je moguće pasivno prisluškivanje komunikacije sa veće udaljenosti. Nije nam poznat planirani protokol za novu verziju LK, te stoga u ovom dokumentu uključujemo i preporuku u pogledu odgovarajućih protokola beskontaktne komunikacije.
 
 ### Ostalo
-- Otisak prsta na kartici samo unosi rizik falsifikovanja a ne donosi nikakva unapređenja, jer je otisak i tako dostupan na samom čipu. Alternativno, može da se zadrži na plastici za one koji ne žele čip.
+- Otisak prsta na kartici samo unosi rizik od falsifikovanja a ne donosi nikakva unapređenja, jer je otisak i tako dostupan na samom čipu. Alternativno, može da se zadrži na plastici za one koji ne žele čip.
