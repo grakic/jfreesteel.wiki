@@ -51,18 +51,18 @@ Pravovremenim otvaranjem teme bezbednosti želimo da se bavimo argumentima, real
 ## Prednosti
 
 ### Čip
-- Omogućava skladištenje promenljivih podataka kao što su adresa stanovanja, što produžava realni rok važenja LK što je i finansijska ušteda, ali i ušteda u pogledu opterećenja birokratije. Omogućava skladištenje otiska prsta što može biti alternativa štampanju istog na samoj kartici.
+- Omogućava skladištenje promenljivih podataka kao što su adresa stanovanja, što produžava realni rok važenja LK što je i finansijska ušteda, ali i ušteda u pogledu opterećenja birokratije. Omogućava skladištenje otiska prsta što može biti alternativa štampanju istog na samoj kartici, ukoliko taj podatak bude i dalje obavezno uskladišten.
 
 ### Digitalni sertifikat
-- Pruža zamenu za fizički potpis građana/ki. Pravi efekat ove izmene jeste tolikog obima da ga nije moguće na odgovarajući način zamisliti. Jednostavno, svaki poslovni proces koji uključuje fizički potpis će moći da se ubrza i prostorno dislocira što će povećati domet procesa i u njega uneti nove mogućnosti. Šire prihvatanje sertifikata će dovesti i do pojave novih usluga, kako na relaciji građanin/ka-država, tako i na relaciji ka poslovnom sektoru.
+- Pruža zamenu za fizički potpis građana/ki. Pravi efekat ove izmene jeste tolikog obima da ga nije moguće na odgovarajući način zamisliti. Jednostavno, svaki poslovni proces koji uključuje fizički potpis će moći da se ubrza i prostorno i vremenski dislocira što će povećati domet samog procesa i u njega uneti nove mogućnosti. Šire prihvatanje sertifikata će dovesti i do pojave novih usluga, kako na relaciji građanin/ka-država, tako i na relaciji ka poslovnom sektoru.
 
 ### Beskontaktno čitanje
-- 
+- Da bi se prva verzija LK očitala, neophodan je čitač. Iako on nije veliko finansijsko opterećenje, praktično to jeste prepreka, a takođe i zahteva prisutnost, odnosno posedovanje, računara. Treba imati i na umu da će nova generacija LK imati rok važenja 10 godina, a da će u tom periodu većina građana/ki imati u svom posedu pametni telefon ili tablet sa podrškom za beskontaktnu komunikaciju. Ako LK ne budu podržavale ovaj vid komunikacije, to će u budućnosti predstavljati prepreku široj implementaciji, odnosno doprineće usporavanju procesa.
 
 ## Mane
 
 ### Čip
-- 
+- Protivnici posedovanja LK sa čipom u većini slučajeva, nakon detaljnije stručno-tehničke rasprave, dođu do stava da jednostavno žele da zadrže svoje pravo da odbiju čip. S tehničkog aspekta, sam čip nije problem, ali izostanak poverenja ka celom državnom aparatu dovodi do straha. Ovome naravno doprinosi i izostanak transparentnosti pri uvođenja LK, nespretno uvođenje, mnogobrojne tehničke greške koje su se dešavale, kao i monopolski pristup ka softverskoj podršci i zatvorenost samog koda i specifikacije.
 
 ### Digitalni sertifikat
 - 
