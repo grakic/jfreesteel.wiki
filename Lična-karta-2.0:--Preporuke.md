@@ -1,12 +1,18 @@
 # Uvod
-_U vezi sa najavom u medijima o [novoj generaciji ličnih karti sa čipom](http://www.mup.gov.rs/cms_cir/saopstenja.nsf/saopstenja-MUP.h?OpenPage&ExpandSection=2#_Section2), kao posmatrači sa strane sastavljamo spisak želja. Ako bude zanimljivih predloga i malo volje, sadržaj bi trebalo oblikovati u formu pisma sa preporukama._
+U vezi sa najavom u medijima o [novoj generaciji ličnih karti sa čipom](http://www.mup.gov.rs/cms_cir/saopstenja.nsf/saopstenja-MUP.h?OpenPage&ExpandSection=2#_Section2), kao posmatrači sa strane sastavljamo spisak želja. Ako bude zanimljivih predloga i malo volje, sadržaj bi trebalo oblikovati u formu pisma sa preporukama.
+
+Takođe, treba imati na umu da se ovaj dokument **ne bavi** sledećim temama:
+* Obaveznost izbora čipa na ličnoj karti,
+* Obaveznost uzimanja digitalnog sertifikatam,
+* Obaveznost izbora bekontaktne komunikacije čipa,
+* Ideju prikupljanja i skladištenja biometrijskih podataka.
 
 # Teme
 
 ## Interoperabilnost
-Lične karte izdaje MUP kojeg finansiraju poreski obveznici. To je polazna tačka, jer ako svi građani to finansiraju, svi moraju i biti u mogućnosti tako kreirane usluge da koriste. MUP uvodi lične karte sa čipom koji omogućava servise elektronske uprave, što jeste neophodno u modernom društvu. Ono što se ne sme dozvoliti jeste da na mala vrata uđe monopol na računarske operativne sisteme. Trenutna lična karta može da funkcioniše isključivo na Microsoft Windows platformi. Ovo je problem, jer sve institucije u državi, kao i sve kompanije u državi koje sarađuju sa građanima, odnosno klijentima, moraju da poseduju čitače ličnih karti. Ovo se dalje prevodi u obavezu svih institucija i kompanija da poseduju računare sa instaliranim pomenutim komercijalnim softverom. Ukratko, evolucijom ove činjenice dolazimo do tehnološki ugušenog društva sa državno sponzorisanim monopolom na tržištu.
+Lične karte izdaje MUP kojeg finansiraju poreski obveznici. To je polazna tačka, jer ako svi građani/ke to finansiraju, svi moraju i biti u mogućnosti tako kreirane usluge da koriste. MUP uvodi lične karte sa čipom koji omogućava servise elektronske uprave, što jeste neophodno u modernom društvu. Ono što se ne sme dozvoliti jeste da na mala vrata uđe monopol na računarske operativne sisteme. Trenutna lična karta može da funkcioniše isključivo na Microsoft Windows platformi. Ovo je problem, jer sve institucije u državi, kao i sve kompanije u državi koje sarađuju sa građanima/kama, odnosno klijentima, moraju da poseduju čitače ličnih karti. Ovo se dalje prevodi u obavezu svih institucija i kompanija da poseduju računare sa instaliranim pomenutim komercijalnim softverom. Ukratko, evolucijom ove činjenice dolazimo do tehnološki ugušenog društva sa državno sponzorisanim monopolom na tržištu.
 - Podrška za operativne sisteme
-  - Država ne sme da građanima nameće izbor komercijalnog softvera.
+  - Država ne sme da građanima/kama nameće izbor komercijalnog softvera.
   - Idealno bi bilo omogućiti punu softversku podršku za Windows, Linux i Mac operativne sisteme. Čista Java implementacija bi za jedan deo funkcionalnosti softvera za ličnu kartu mogla da obezbedi veliku prenosivost. Ukoliko za to nema kapaciteta, apsolutno je neophodno objaviti otvorenu specifikaciju po kojoj zainteresovana javnost može da razvija sopstvene aplikacije za bilo koju platformu (uključujući i mobilne platforme sa NFC podrškom: Windows Phone, Android, iOS).
 - Specifikacija zapisa podataka i komunikacije sa čipom LK
   - Specifikacija i preko kontaktnog i beskontaktnog interfejsa mora biti otvorena.
@@ -33,7 +39,7 @@ Pravovremenim otvaranjem teme bezbednosti želimo da se bavimo argumentima, real
   - Komunikacija mora biti zaštićena od prisluškivanja.
   - Kartica i čitač na početku komunikacije treba da generišu simetrični ključ za šifrovanje.
   - Mogućnost komunikacija preko beskontaktnog interfejsa bi trebala da bude opciona pri izdavanju LK.
-    - **Alternativno**: Mogućnost komunikacija preko beskontaktnog interfejsa može biti obavezma ukoliko korisnik može da uključi/isključi ovu mogućnost tokom korišćenja LK. (Goran: Rekao bih da je ovo nepotrebna komplikacija. Zamisli kroz par godina šalter i građane koji bezuspešno trljaju karticu o čitač zaboravivši da su tamo nešto deaktivirali pri preuzimanju. „Hipici“ uvek mogu da je isprže u mikrotalasnoj.)
+    - **Alternativno**: Mogućnost komunikacija preko beskontaktnog interfejsa može biti obavezma ukoliko korisnik može da uključi/isključi ovu mogućnost tokom korišćenja LK. (Goran: Rekao bih da je ovo nepotrebna komplikacija. Zamisli kroz par godina šalter i građane/ke koji bezuspešno trljaju karticu o čitač zaboravivši da su tamo nešto deaktivirali pri preuzimanju. „Hipici“ uvek mogu da je isprže u mikrotalasnoj.)
 
 ## Ostalo
 - Mogućnost spajanja drugih ličnih e-dokumenata sa LK
@@ -45,20 +51,25 @@ Pravovremenim otvaranjem teme bezbednosti želimo da se bavimo argumentima, real
 ## Prednosti
 
 ### Čip
+- Omogućava skladištenje promenljivih podataka kao što su adresa stanovanja, što produžava realni rok važenja LK što je i finansijska ušteda, ali i ušteda u pogledu opterećenja birokratije. Omogućava skladištenje otiska prsta što može biti alternativa štampanju istog na samoj kartici.
 
 ### Digitalni sertifikat
+- Pruža zamenu za fizički potpis građana/ki. Pravi efekat ove izmene jeste tolikog obima da ga nije moguće na odgovarajući način zamisliti. Jednostavno, svaki poslovni proces koji uključuje fizički potpis će moći da se ubrza i prostorno dislocira što će povećati domet procesa i u njega uneti nove mogućnosti. Šire prihvatanje sertifikata će dovesti i do pojave novih usluga, kako na relaciji građanin/ka-država, tako i na relaciji ka poslovnom sektoru.
 
 ### Beskontaktno čitanje
+- 
 
 ## Mane
 
 ### Čip
-- Želja da 
+- 
 
 ### Digitalni sertifikat
+- 
 
 ### Beskontaktno čitanje
 - Za beskontaktnu identifikaciju nije neophodno svesno učešće vlasnika. U praksi je očitavanje LK moguće sa odaljenosti od 2cm. U laboratorijskim uslovima do 15cm, što može prerasti u svakodnevne uslove tokom roka važenja LK od 10 godina.
+- Za bezbednu beskontaktnu komunikaciju neophodno je koristiti zaštićen protokol, u suprotnom je moguće pasivno prisluškivanje komunikacije sa veće udaljenosti. Nije nam poznat planirani protokol za novu verziju LK, te stoga u ovom dokumentu uključujemo i preporuku u pogledu odgovarajućih protokola beskontaktne komunikacije.
 
 ### Ostalo
 - Otisak prsta na kartici samo unosi rizik falsifikovanja a ne donosi nikakva unapređenja, jer je otisak i tako dostupan na samom čipu. Alternativno, može da se zadrži na plastici za one koji ne žele čip.
