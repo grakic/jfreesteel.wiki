@@ -1,4 +1,7 @@
+# Uvod
 _U vezi sa najavom u medijima o [novoj generaciji ličnih karti sa čipom](http://www.mup.gov.rs/cms_cir/saopstenja.nsf/saopstenja-MUP.h?OpenPage&ExpandSection=2#_Section2), kao posmatrači sa strane sastavljamo spisak želja. Ako bude zanimljivih predloga i malo volje, sadržaj bi trebalo oblikovati u formu pisma sa preporukama._
+
+# Teme
 
 ## Interoperabilnost
 Lične karte izdaje MUP kojeg finansiraju poreski obveznici. To je polazna tačka, jer ako svi građani to finansiraju, svi moraju i biti u mogućnosti tako kreirane usluge da koriste. MUP uvodi lične karte sa čipom koji omogućava servise elektronske uprave, što jeste neophodno u modernom društvu. Ono što se ne sme dozvoliti jeste da na mala vrata uđe monopol na računarske operativne sisteme. Trenutna lična karta može da funkcioniše isključivo na Microsoft Windows platformi. Ovo je problem, jer sve institucije u državi, kao i sve kompanije u državi koje sarađuju sa građanima, odnosno klijentima, moraju da poseduju čitače ličnih karti. Ovo se dalje prevodi u obavezu svih institucija i kompanija da poseduju računare sa instaliranim pomenutim komercijalnim softverom. Ukratko, evolucijom ove činjenice dolazimo do tehnološki ugušenog društva sa državno sponzorisanim monopolom na tržištu.
@@ -36,3 +39,26 @@ Pravovremenim otvaranjem teme bezbednosti želimo da se bavimo argumentima, real
 - Mogućnost spajanja drugih ličnih e-dokumenata sa LK
   - Inicijalno omogućiti integraciju postojećih i budućih e-dokumenata (više aplikacija u čipu sa odvojenom kontrolom pristupa): zdravstvena knjižica, vozačka dozvola,...
 - Pregledati ima li drugih novosti u vezi [eIDAS](http://eur-lex.europa.eu/Notice.do?val=679649%3Acs) (Regulation on Electronic Identification and Trust Services), EU STORK LSP i reforme EU direktive 1999/93/EC.
+
+# Analiza
+
+## Prednosti
+
+### Čip
+
+### Digitalni sertifikat
+
+### Beskontaktno čitanje
+
+## Mane
+
+### Čip
+- Želja da 
+
+### Digitalni sertifikat
+
+### Beskontaktno čitanje
+- Za beskontaktnu identifikaciju nije neophodno svesno učešće vlasnika. U praksi je očitavanje LK moguće sa odaljenosti od 2cm. U laboratorijskim uslovima do 15cm, što može prerasti u svakodnevne uslove tokom roka važenja LK od 10 godina.
+
+### Ostalo
+- Otisak prsta na kartici samo unosi rizik falsifikovanja a ne donosi nikakva unapređenja, jer je otisak i tako dostupan na samom čipu. Alternativno, može da se zadrži na plastici za one koji ne žele čip.
