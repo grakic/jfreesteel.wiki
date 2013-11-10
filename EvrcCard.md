@@ -17,13 +17,14 @@
 <hr>
 <br/><br/>
 
-## Serbian eVRC ATR
+## Serbian eVRC ATRs
     3B DB 96 00 80 B1 FE 45 1F 83 00 31 C0 64 1A 18 01 00 0F 90 00 52
 Serbian Car registration ID card / Serbian Electronic Vehicle Registration card
-<br/><a href="http://ludovic.rousseau.free.fr/softwares/pcsc-tools/smartcard_list.txt">http://ludovic.rousseau.free.fr/softwares/pcsc-tools/smartcard_list.txt</a>
 <br/><br/>
+    3B FF 13 00 FF 80 31 FE 45 53 46 53 45 2D 43 58 33 32 32 2D 56 18 03 08 77
+Giesecke & Devrient SmartCafe Expert 32K v2.0 #2
 
-
+<a href="http://ludovic.rousseau.free.fr/softwares/pcsc-tools/smartcard_list.txt">smartcard_list.txt</a>
 
 ## Serbian eVRC AID value
     A0 00 00 00 77 01 08 00 07 00 00 FE 00 00 AD F2
