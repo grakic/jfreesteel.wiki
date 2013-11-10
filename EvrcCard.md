@@ -20,7 +20,9 @@
 ## Serbian eVRC ATRs
     3B DB 96 00 80 B1 FE 45 1F 83 00 31 C0 64 1A 18 01 00 0F 90 00 52
 Serbian Car registration ID card / Serbian Electronic Vehicle Registration card
-<br/><br/>
+
+<br/>
+
     3B FF 13 00 FF 80 31 FE 45 53 46 53 45 2D 43 58 33 32 32 2D 56 18 03 08 77
 Giesecke & Devrient SmartCafe Expert 32K v2.0 #2
 
