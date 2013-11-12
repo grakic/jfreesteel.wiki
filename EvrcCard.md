@@ -1,4 +1,3 @@
-# Moved to [https://github.com/grakic/jevrc/wiki](grakic/jevrc)
+# Moved to [grakic/jevrc](https://github.com/grakic/jevrc/wiki)
 
 <img src="http://blog.goranrakic.com/archives/slike/myImage-evrc.png" width="550px"  >
-
