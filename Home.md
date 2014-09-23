@@ -13,7 +13,7 @@ Naredbom <tt>mvn install</tt> uz instalirane JDT i Maven u direktorijumu /jfrees
 
 Da biste uspešno kompajlirali eidapplet potrebno je da obezbedite lokalni Maven artifakt za vezu Java apleta i JavaScripta. Takođe potreban vam je sertifikat kojim se potpisuje aplet, a možete koristiti i samopotpisani sertifikat. Uputstva su u <a href="https://github.com/grakic/jfreesteel/blob/master/eidapplet/README.javascript">/eidapplet/README.javascript</a> i <a href="https://github.com/grakic/jfreesteel/blob/master/eidapplet/README.signing">/eidapplet/README.signing</a>. Pročitajte ih detaljno i kompajliranje neće biti komplikovano. Primer korišćenja apleta je dat u datoteci <a href="https://github.com/grakic/jfreesteel/blob/master/eidapplet/eidapplet-demo.html">/eidapplet/eidapplet-demo.html</a>.
 
-Za detalje o kodu pogledajte [[CodeReview]], a korisni će biti i slajdovi <a href="https://speakerdeck.com/u/grakic/p/jfreesteel-citanje-elektronske-licne-karte-u-javi">JFreesteel - čitanje elektronske lične karte u Javi</a>. <a href="https://github.com/grakic/jfreesteel/blob/master/README.md">README datoteka</a> takođe sadrži uputstvo o korišćenju API-ja.
+Za detalje o kodu pogledajte [[CodeReview]], a korisni će biti i slajdovi <a href="https://speakerdeck.com/u/grakic/p/jfreesteel-citanje-elektronske-licne-karte-u-javi">JFreesteel - čitanje elektronske lične karte u Javi</a>. Kratko uputstvo o korišćenju API-a se nalazi u <a href="https://github.com/grakic/jfreesteel/blob/master/README.md">README datoteci</a>.
 
 <p>&nbsp;</p>
 
