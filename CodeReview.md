@@ -1,5 +1,9 @@
+Kratko uputstvo o korišćenju API-a se nalazi u <a href="https://github.com/grakic/jfreesteel/blob/master/README.md">README datoteci</a>.
+
+<hr/>
+
 Isečak iz prepiske e-poštom, da se ne izgubi dok ne bude napisano nešto bolje.
-<p>&nbsp;</p>
+<br/>
 
 U subotu, 02. 07 2011. у 17:58 +0200, Goran Rakić piše:
 
