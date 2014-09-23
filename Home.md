@@ -68,7 +68,6 @@ Ako želite da pripomognete razvoj, evo nekih ideja:
 </p><p>Pretpostavljam da je ideja da se pročitaju neki ključevi iz 0F A1 (6+20 bajtova) i 0F A3 (6+14 bajtova), zatraže ovlašćenja sa VERIFY i tim nekim osmobajtnim nizom pa onda novi pin šifruje i zapakuje u niz koji se upiše nazad u 0F 13. Na kraju se bira MF (koreni direktorijum) verovatno kako bi se prekinula ovlašćenja ili resetovalo nešto slično.</p></blockquote></li>
 <li>Napisati Java Crypto Provider (kao u <a href="http://www.e-contract.be/sites/commons-eid/commons-eid-jca/apidocs/be/fedict/commons/eid/jca/package-summary.html">Commons eID</a>) na nivou APDU funkcija sa PKI funkcijama kartice kao zamena za midlver. Za početak tu je <a href="http://code.google.com/p/rsidlib/">http://code.google.com/p/rsidlib/</a>.</li>
 <li>Razviti slobodan midlver za GNU/Linux, moguće zasnovan na OpenSC</li>
-<li><a href="http://blog.goranrakic.com/archives/2011/07/citanje_saobracajne_dozvole_sa_cipom.html">Saobraćajne dozvole</a>, [[EvrcCard]]</li>
 <li>...</li>
 </ul>
 <p>&nbsp;</p>
