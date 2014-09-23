@@ -8,9 +8,9 @@ metode za "formatirano" čitanje. Kada se napuni, instanca ove klase može
 da se koristi u drugim programima, npr. ispiše u terminal, baci na GUI formu
 ili PDF izveštaj.
 
-2) EidCard klasa komunicira sa karticom i čita TLV iz pojedinačnih EF. U
-konstruktor se prosleđuje veza sa terminalom (kod Jave to je Card
-objekat iz terminal.connect()). Javni API readEidInfo(), readEidPhoto().
+2) EidCard klasa komunicira sa karticom i čita TLV iz pojedinačnih EF. Instanca
+se dobija preko EidCard.fromCard() uz prosleđenu vezu sa terminalom (kod Jave to
+je Card objekat iz terminal.connect()). Javni API readEidInfo(), readEidPhoto().
 
 3) Opciono može da se koristi i Reader klasa koja omotava PC/SC terminal
 i implementira Observer-Listener za događaje kartica ubačena - izbačena.
@@ -48,6 +48,4 @@ easily changed in the future with new series of cards. All 3 files are read much
 faster than you can remove and insert new card.
 
 There is a missing feature in EidCard that should be able to validate EidInfo
-against the signature stored somewhere on a card. Official Windows application
-is not doing this at the moment. I do not know if there is a single signature
-for all data (with or without photo), or each EF is signed individually.
+against the signature stored somewhere on a card.
