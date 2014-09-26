@@ -3,7 +3,7 @@
 Kod u skladištu je podeljen na JFreesteel biblioteku (u direktorijumu /jfreesteel) i GUI aplikaciju eId Viewer koja koristi biblioteku (u direktorijumu /eidviewer). Tu je i Java aplet koji omogućava čitanje lične karte iz JavaScripta (u direktorijumu /eidapplet). Biblioteka i aplet su objavljeni pod GNU LGPLv3 slobodnom licencom. Aplikacija je objavljena pod GNU Affero GPLv3 licencom pošto koristi iText biblioteku.
 
 <br/>
-<img src="http://devbase.net/jfreesteel/screens/eidviewer1.png" />
+<img src="http://jfreesteel.devbase.net/static/images/screens/ubuntu_step6.png" />
 <br/>
 
 Zakpre možete poslati na e-adresu grakic@devbase.net ili kao pull request kroz <a href="https://github.com/grakic/jfreesteel">GitHub</a>, pogledati  stranicu [[GitWorkflow]] i [[CodeStyle]]. Kopiju koda pravite naredbom: <tt>git clone git://github.com/grakic/jfreesteel.git</tt>.
@@ -18,7 +18,7 @@ Za detalje o kodu pogledajte [[CodeReview]], a korisni će biti i slajdovi <a hr
 <p>&nbsp;</p>
 
 <h2>Veb sajt</h2>
-Na adresi: <a href="http://devbase.net/jfreesteel/">http://devbase.net/jfreesteel/</a><br/>
+Na adresi: <a href="http://jfreesteel.devbase.net">http://jfreesteel.devbase.net</a><br/>
 
 <p>&nbsp;</p>
 
