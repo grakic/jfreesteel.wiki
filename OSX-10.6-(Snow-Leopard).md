@@ -23,4 +23,4 @@ Prva dva koraka mogu da se naprave na bilo kom operativnom sistemu uz JDK i Mave
 
 Za pokretanje programa na OSX 10.6 kroz Software Update potrebno je da instalirate poslednju verziju Apple Java 6 ([1.6.0_65](https://support.apple.com/en-us/HT202821)) što bi trebalo da omogući stabilno pokretanje programa koji je prethodno pripremljen.
 
-Ukoliko na 64-bitnim sistemima koristite neku stariju verziju Apple Java 6, za stabilan rad je neophodno primorati javu na pokretanje u 32-bitnom okruženju, na primer iz terminala naredbom: `java -d32 -jar /Applications/JFreesteel*.app/Contents/Java/eidviewer.jar`
+Ukoliko na 64-bitnim sistemima koristite neku stariju verziju Apple Java 6, za stabilan rad je neophodno primorati javu na pokretanje u 32-bitnom okruženju, na primer iz terminala: `java -d32 -jar /Applications/JFreesteel*.app/Contents/Java/eidviewer.jar`
