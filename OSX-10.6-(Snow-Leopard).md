@@ -1,6 +1,6 @@
 Program JFreesteel eID Viewer sa [sajta projekta](http://jfreesteel.devbase.net/program/osx/) je preveden za Java 7 ili noviju.
 
-Oracle Java 7 je dostupna samo za Apple OSX 10.7 i noviji, u 64-bitnoj varijanti. Da bi koristili program na OSX 10.6 (Snow Leopard) neophodno je da ili prevedete program za Javu 6 ili da na 64-bitnom OSX 10.6 sistemu pokušate „na silu“ da instalirate Oracle Java 7 tako što ćete lažno privremeno [promeniti oznaku verzije sistema](http://justindaigle.com/blog/2010/02/tutorial-change-mac-os-x-system-version/).
+Oracle Java 7 je dostupna samo za Apple OSX 10.7 i noviji, u 64-bitnoj varijanti. Da bi koristili program na OSX 10.6 (Snow Leopard) neophodno je da ili prevedete program za Javu 6 ili da na 64-bitnom OSX 10.6 sistemu pokušate „na silu“ da instalirate Oracle Java 7 tako što ćete da privremeno lažno [promenite oznaku verzije sistema](http://justindaigle.com/blog/2010/02/tutorial-change-mac-os-x-system-version/).
 
 ## OSX 10.6 i Oracle Java 7 (samo za 64-bit)
 
