@@ -19,6 +19,10 @@ Za stabilan rad programa na OSX 10.6 najpre treba da pripremimo prilagođenu ver
 
 3. Napraviti .app bundle sa prevedenim programom
 
-Praktično prva dva koraka možemo da napravimo na bilo kom operativnom sistemu uz JDK i Maven, ali za poslednji korak je neophodan OSX.
+Prva dva koraka mogu da se naprave na bilo kom operativnom sistemu uz JDK i Maven, ali je za poslednji korak neophodan OSX.
 
-Za pokretanje programa na OSX 10.6 treba kroz Software Update instalirati poslednju verziju Apple Java 6 ([1.6.0_65](https://support.apple.com/en-us/HT202821)) što bi trebalo da omogući stabilno pokretanje programa.
+Za pokretanje programa na OSX 10.6 kroz Software Update potrebno je da instalirate poslednju verziju Apple Java 6 ([1.6.0_65](https://support.apple.com/en-us/HT202821)) što bi trebalo da omogući stabilno pokretanje programa koji je prethodno pripremljen.
+
+Ukoliko na 64-bitnim sistemima koristite neku stariju verziju Apple Java 6, za stabilan rad je neophodno pokretanje programa iz terminala sa argumentom `-d32`:
+
+    `java -d32 -jar /Applications/JFreesteel*.app/Contents/Java/eidviewer.jar`
