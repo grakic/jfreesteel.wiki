@@ -1,8 +1,8 @@
 Program JFreesteel eID Viewer sa [sajta projekta](http://jfreesteel.devbase.net/program/osx/) je preveden za Java 7 ili noviju.
 
-Oracle Java 7 je dostupna samo za Apple OSX 10.7 i noviji, u 64-bitnoj varijanti. Da bi koristili program na OSX 10.6 (Snow Leopard) neophodno je da ili prevedete program za Javu 6 ili da na 64-bitnom sistemu pokušate „na silu“ da instalirate Oracle Java 7 tako što ćete lažno privremeno [promeniti oznaku verzije sistema](http://justindaigle.com/blog/2010/02/tutorial-change-mac-os-x-system-version/).
+Oracle Java 7 je dostupna samo za Apple OSX 10.7 i noviji, u 64-bitnoj varijanti. Da bi koristili program na OSX 10.6 (Snow Leopard) neophodno je da ili prevedete program za Javu 6 ili da na 64-bitnom OSX 10.6 sistemu pokušate „na silu“ da instalirate Oracle Java 7 tako što ćete lažno privremeno [promeniti oznaku verzije sistema](http://justindaigle.com/blog/2010/02/tutorial-change-mac-os-x-system-version/).
 
-## OSX 10.6 i Oracle Java 7 (64-bit)
+## OSX 10.6 i Oracle Java 7 (samo za 64-bit)
 
 Na OSX 10.6 drajver za CCID čitač kartica dolazi samo u 32-bitnoj varijanti, pa bi za stabilan rad bilo neophodno da pokrenemo Javu u 32-bitnom režimu. Međutim Oracle Java 7 dolazi samo u 64-bitnoj varijanti pa to nije moguće. Ovo povremeno izaziva „rušenje programa“ JFreesteel eID Viewer, a program sporije prepoznaje umetanje i vađenje kartice.
 
