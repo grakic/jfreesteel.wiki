@@ -1,8 +1,8 @@
-Svako ko ima commit pravo, može slobodno manje ispravke direktno da pusti u master granu i ostali će sa git pull da ih pokupe.
+Svako ko ima commit pravo, može slobodno manje ispravke direktno da pusti u master granu i ostali će sa `git pull` moći da ih pokupe.
 
-Za neke veće zakrpe može da se napravi posebna javna grana (git branch anikolic-itext-report; git push anikolic-itext-report origin) ili se radi u odvojenom klonu/grani, pa to objavi sa pull/merge request kroz GitHub ili Gitorious ili zakrpom na grakic@debase.net sa git format-patch.
+Za neke veće zakrpe može da se napravi posebna javna grana (git branch anikolic-itext-report; git push anikolic-itext-report origin) ili se radi u odvojenom klonu/grani, pa to objavi sa pull/merge request kroz GitHub ili zakrpom na grakic@debase.net koja je priređena sa `git format-patch`.
 
-git commit bi trebalo da ide nakon svake logički vezane ispravke, jer to kasnije pravi jedini changelog koji imamo. Pre objavljivanja (push) moguće je sa git rebase -i zbiti (squash) više predaja u jednu.
+`git commit` bi trebalo koristiti nakon svake logički vezane ispravke, jer to kasnije pravi jedini changelog koji imamo. Pre objavljivanja (push) moguće je sa `git rebase -i` zbiti (squash) više predaja u jednu.
 
 ### Literatura
 [Git documentation portal](http://git-scm.com/documentation)<br>
