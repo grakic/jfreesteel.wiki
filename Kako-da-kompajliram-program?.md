@@ -8,9 +8,7 @@ Za prevođenje programa na bilo kom sistemu (Windows, GNU/Linux, OSX) potrebno j
 [Apache Maven](https://maven.apache.org/download.cgi)
 
 ## Priprema za Microsoft Windows
-Instalirajte Oracle JDK.
-
-Preuzmite Binary ZIP distribuciju mavena i raspakujte je npr. u `C:\Program Files\Apache\maven`
+Instalirajte Oracle JDK. Preuzmite Binary ZIP distribuciju mavena i raspakujte je npr. u `C:\Program Files\Apache\maven`
 
 Zatim podesite promenljive okruženja JAVA_HOME, M2_HOME, MAVEN_HOME i PATH [prema uputstvu](http://www.mkyong.com/maven/how-to-install-maven-in-windows/), odnosno:
 
