@@ -16,7 +16,7 @@ U korenskoj fascikli definisan je meta-projekat `jfreesteel-project`, biblioteka
 
 <h4>Pročitajte [[Kako da kompajliram program?|Kako da kompajliram program?]]</h4>
 
-Za detalje o kodu pogledajte [[CodeReview]], a korisni će biti i slajdovi <a href="https://speakerdeck.com/u/grakic/p/jfreesteel-citanje-elektronske-licne-karte-u-javi">JFreesteel - čitanje elektronske lične karte u Javi</a>.
+Za više detalja o kodu pogledajte stranicu [[CodeReview]], a korisni će biti i slajdovi <a href="https://speakerdeck.com/u/grakic/p/jfreesteel-citanje-elektronske-licne-karte-u-javi">JFreesteel - čitanje elektronske lične karte u Javi</a>.
 
 Kratko uputstvo na engleskom o korišćenju API-a se nalazi u <a href="https://github.com/grakic/jfreesteel/blob/master/README.md">README datoteci</a>.
 
