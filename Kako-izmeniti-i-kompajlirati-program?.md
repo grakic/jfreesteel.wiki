@@ -1,0 +1,58 @@
+> Pitanje: Kako da prevedem program nakon što izmenim java kod?
+
+Za prevođenje programa na bilo kom sistemu (Windows, GNU/Linux, OSX) potrebno je instalirati java razvojno okruženje (npr. Oracle JDK) i Apache Maven. Izvorni kod možete da kompajlirate na bilo kom sistemu, a dobijeni rezultat će raditi na svim - nema potrebe da posebno kompajlirate za Windows i za na primer GNU/Linux.
+
+## Linkovi
+[Oracle JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+
+[Apache Maven](https://maven.apache.org/download.cgi)
+
+## Priprema za Microsoft Windows
+Instalirajte Oracle JDK.
+
+Preuzmite Binary ZIP distribuciju mavena i raspakujte je npr. u `C:\Program Files\Apache\maven`
+
+Zatim podesite promenljive okruženja JAVA_HOME, M2_HOME, MAVEN_HOME i PATH [prema uputstvu](http://www.mkyong.com/maven/how-to-install-maven-in-windows/), odnosno:
+
+    JAVA_HOME  C:\Program Files\Java\jdk... (putanja instalacije Oracle JDK)
+    M2_HOME    C:\Program Files\Apache\maven
+    MAVEN_HOME C:\Program Files\Apache\maven
+    PATH       dodajte %M2_HOME%\bin u listu razdvojeno ; (tačka zapeta)
+
+Otvorite terminal (npr. Power Shell ili Command Prompt) i proverite instalaciju:
+
+    javac -version
+    mvn –version
+
+## Priprema za GNU/Linux
+Koristeći pakete distribucije instalirajte Oracle JDK ili OpenJDK razvojni paket (`default-jdk` ili `java-1.8.0-openjdk-devel`) i maven. Za izradu Windows instalacije (setup.exe) instalirajte i `nsis`. Proverite  instalaciju istim naredbama kao za Windows.
+
+## Priprema za OSX
+
+Instalirajte Oracle JDK i raspakujte maven arhivu. Podesite promenljive po uzoru na Windows postavke i proverite instalaciju.
+
+
+## Kompajliranje
+
+U terminalu pređite u fasciklu projekta jfreesteel (korenski folder) i kucajte
+
+    mvn package
+
+Ovo će kompajlirati kod u `eidviewer/target/eidviewer-1.1.jar` koji možete odmah da pokrenete iz fascikle target naredbom
+
+    java -jar eidviewer-1.1.jar
+
+
+### Instalacija (setup)
+
+Izrada Windows instalacije je opcioni korak za koji prethodno treba instalirati još i [NSIS](http://nsis.sourceforge.net/Download). Pređite u fasciklu eidviewer i koristite naredbu
+
+    mvn install
+
+Rezultat će biti sačuvan kao `eidviewer/target/jfreesteel-eidviewer-1.1-unsigned.exe`.
+
+Ukoliko naredbu pokrenete nad meta-projektom, aplet iz projekta eidapplet očekuje da prethodno [napravite samopotpisani sertifikat](https://github.com/grakic/jfreesteel/blob/master/eidapplet/README.signing) kojim će aplet biti potpisan.
+
+### Napomena
+
+Umesto posebne instalacije JDK i Mavena, može se koristiti neko integrisano razvojno okruženje kao što su Eclipse, NetBeans ili IntelliJ IDEA. U razvojnom okruženju najpre treba uvesti maven meta-projekat jfreesteel, a zatim koristiti opcije za kompilaciju i pokretanje iz samog okruženja. To uglavnom omogućava brži ciklus izmena-kompilacija-testiranje.
