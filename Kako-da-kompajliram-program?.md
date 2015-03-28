@@ -29,7 +29,7 @@ Zatim podesite promenljive okruženja JAVA_HOME, M2_HOME, MAVEN_HOME i PATH [pre
 Otvorite terminal (npr. Power Shell ili Command Prompt) i proverite instalaciju:
 
     javac -version
-    mvn –version
+    mvn -version
 
 #### GNU/Linux
 Koristeći pakete distribucije instalirajte Oracle JDK ili OpenJDK razvojni paket (Za Debian/Ubuntu paket `default-jdk` ili `java-1.8.0-openjdk-devel` za Fedora distribuciju) i paket `maven`. Za izradu Windows instalacije (setup.exe) instalirajte još i paket `nsis`. Proverite  instalaciju istim naredbama kao za Windows.
