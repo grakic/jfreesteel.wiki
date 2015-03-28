@@ -10,7 +10,7 @@ Kako Oracle Java 7 nije predviđena da radi na OSX 10.6 mogući su i drugi probl
 
 ## OSX 10.6 i Apple Java 6
 
-Za stabilan rad programa na OSX 10.6 najpre treba da pripremimo prilagođenu verziju aplikacije. Ovo možemo da uradimo na bilo kojoj novijoj verziji OSX, koristeći Oracle Java JDK i Maven:
+Za stabilan rad programa na OSX 10.6 najpre treba da pripremimo prilagođenu verziju aplikacije. Ovo možemo da uradimo na bilo kojoj novijoj verziji OSX, koristeći Oracle Java JDK i Maven (vidi [[Kako da kompajliram program?|Kako-da-kompajliram-program?]]):
 
 1. Preuzeti izvorni kod sa GitHub-a
 2. Prevesti biblioteku JFreesteel i program eidviewer ciljajući Javu 6:
