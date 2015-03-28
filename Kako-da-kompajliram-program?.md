@@ -12,7 +12,7 @@ Napomena: Umesto posebne instalacije JDK i Mavena i rada u terminalu, mnogi prog
 
 <p>&nbsp;</p>
 ## Priprema
-### Microsoft Windows
+#### Microsoft Windows
 Instalirajte Oracle JDK. Preuzmite Binary ZIP distribuciju mavena i raspakujte je npr. u `C:\Program Files\Apache\maven`
 
 Zatim podesite promenljive okruženja JAVA_HOME, M2_HOME, MAVEN_HOME i PATH [prema uputstvu](http://www.mkyong.com/maven/how-to-install-maven-in-windows/), odnosno:
@@ -27,10 +27,10 @@ Otvorite terminal (npr. Power Shell ili Command Prompt) i proverite instalaciju:
     javac -version
     mvn –version
 
-### GNU/Linux
+#### GNU/Linux
 Koristeći pakete distribucije instalirajte Oracle JDK ili OpenJDK razvojni paket (Za Debian/Ubuntu paket `default-jdk` ili `java-1.8.0-openjdk-devel` za Fedora distribuciju) i paket `maven`. Za izradu Windows instalacije (setup.exe) instalirajte još i paket `nsis`. Proverite  instalaciju istim naredbama kao za Windows.
 
-### OSX
+#### OSX
 Instalirajte Oracle JDK i raspakujte maven arhivu. Podesite promenljive po uzoru na Windows postavke i proverite instalaciju.
 
 <p>&nbsp;</p>
@@ -44,14 +44,14 @@ Ovo će kompajlirati kod u `eidviewer/target/eidviewer-1.1.jar` koji možete odm
     java -jar eidviewer-1.1.jar
 
 
-### Instalacija (setup.exe)
+<p>&nbsp;</p>
+#### Instalacija (setup.exe)
 Izrada Windows instalacije je opcioni korak za koji prethodno treba instalirati još i [NSIS](http://nsis.sourceforge.net/Download) i koristite naredbu
 
     mvn install
 
 Rezultat će biti sačuvan kao `eidviewer/target/jfreesteel-eidviewer-1.1-unsigned.exe`.
 
-### Dodatno za projekat eidapplet
-Za uspešno prevođenje projekta eidapplet (naredba `package`) potrebno je da obezbedite lokalni Maven artifakt za vezu Java apleta i JavaScripta <a href="https://github.com/grakic/jfreesteel/blob/master/eidapplet/README.javascript">prema uputstvu</a>. 
-
-Naredba `install` zahteva da prethodno [napravite samopotpisani sertifikat](https://github.com/grakic/jfreesteel/blob/master/eidapplet/README.signing) kojim će aplet biti potpisan.
+<p>&nbsp;</p>
+#### Dodatno za projekat eidapplet
+Za uspešno prevođenje projekta eidapplet (naredba `package`) potrebno je da obezbedite lokalni Maven artifakt za vezu Java apleta i JavaScripta <a href="https://github.com/grakic/jfreesteel/blob/master/eidapplet/README.javascript">prema uputstvu</a>.  Naredba `install` još zahteva i da prethodno [napravite samopotpisani sertifikat](https://github.com/grakic/jfreesteel/blob/master/eidapplet/README.signing) kojim će aplet biti potpisan.
