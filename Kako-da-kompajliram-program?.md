@@ -2,6 +2,7 @@
 
 Za prevođenje programa na bilo kom sistemu (Windows, GNU/Linux, OSX) potrebno je instalirati java razvojno okruženje (npr. Oracle JDK) i Apache Maven. Izvorni kod možete da kompajlirate na bilo kom sistemu, a dobijeni rezultat će raditi na svim - nema potrebe da posebno kompajlirate za Windows i za na primer GNU/Linux.
 
+<p>&nbsp;</p>
 ## Linkovi
 [Oracle JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
@@ -9,7 +10,9 @@ Za prevođenje programa na bilo kom sistemu (Windows, GNU/Linux, OSX) potrebno j
 
 Napomena: Umesto posebne instalacije JDK i Mavena i rada u terminalu, mnogi programeri koriste integrisano razvojno okruženje kao što su Eclipse, NetBeans ili IntelliJ IDEA. Za kompilaciju programa, u razvojnom okruženju treba uvesti maven meta-projekat jfreesteel, a zatim koristiti opcije za kompilaciju i pokretanje programa eidviewer iz samog okruženja. To uglavnom omogućava brži ciklus izmena-kompilacija-testiranje.
 
-## Priprema za Microsoft Windows
+<p>&nbsp;</p>
+## Priprema
+### Microsoft Windows
 Instalirajte Oracle JDK. Preuzmite Binary ZIP distribuciju mavena i raspakujte je npr. u `C:\Program Files\Apache\maven`
 
 Zatim podesite promenljive okruženja JAVA_HOME, M2_HOME, MAVEN_HOME i PATH [prema uputstvu](http://www.mkyong.com/maven/how-to-install-maven-in-windows/), odnosno:
@@ -24,10 +27,10 @@ Otvorite terminal (npr. Power Shell ili Command Prompt) i proverite instalaciju:
     javac -version
     mvn –version
 
-## Priprema za GNU/Linux
+### GNU/Linux
 Koristeći pakete distribucije instalirajte Oracle JDK ili OpenJDK razvojni paket (Za Debian/Ubuntu paket `default-jdk` ili `java-1.8.0-openjdk-devel` za Fedora distribuciju) i paket `maven`. Za izradu Windows instalacije (setup.exe) instalirajte još i paket `nsis`. Proverite  instalaciju istim naredbama kao za Windows.
 
-## Priprema za OSX
+### OSX
 Instalirajte Oracle JDK i raspakujte maven arhivu. Podesite promenljive po uzoru na Windows postavke i proverite instalaciju.
 
 <p>&nbsp;</p>
