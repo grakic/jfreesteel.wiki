@@ -15,9 +15,7 @@ Napomena: Umesto posebne instalacije JDK i Mavena i rada u terminalu, mnogi prog
 <p>&nbsp;</p>
 ## Priprema
 #### Microsoft Windows
-Instalirajte Oracle JDK.
-
-Preuzmite Binary ZIP distribuciju mavena i raspakujte je npr. u `C:\Program Files\Apache\maven`
+Instalirajte Oracle JDK. Dalje preuzmite Binary ZIP distribuciju mavena i raspakujte je npr. u `C:\Program Files\Apache\maven`
 
 Zatim podesite promenljive okruženja JAVA_HOME, M2_HOME, MAVEN_HOME i PATH [prema uputstvu](http://www.mkyong.com/maven/how-to-install-maven-in-windows/), odnosno:
 
