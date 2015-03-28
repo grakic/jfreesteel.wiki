@@ -10,7 +10,7 @@ Projekat koristi Maven. U korenskoj fascikli definisan je meta-projekat `jfreest
 
 [Apache Maven](https://maven.apache.org/download.cgi)
 
-Napomena: Umesto posebne instalacije JDK i Mavena i rada u terminalu, mnogi programeri koriste integrisano razvojno okruženje kao što su Eclipse, NetBeans ili IntelliJ IDEA. Za kompilaciju programa, u razvojnom okruženju treba uvesti maven meta-projekat jfreesteel, a zatim koristiti opcije za kompilaciju i pokretanje programa eidviewer iz samog okruženja. To uglavnom omogućava brži ciklus izmena-kompilacija-testiranje.
+Napomena: Umesto posebne instalacije JDK i Mavena i rada u terminalu, mnogi programeri koriste integrisano razvojno okruženje kao što su Eclipse, NetBeans ili IntelliJ IDEA. Za kompilaciju programa, u razvojnom okruženju treba uvesti maven meta-projekat `jfreesteel-project`, a zatim koristiti opcije za kompilaciju i pokretanje programa eidviewer iz samog okruženja. To uglavnom omogućava brži ciklus izmena-kompilacija-testiranje.
 
 <p>&nbsp;</p>
 ## Priprema
