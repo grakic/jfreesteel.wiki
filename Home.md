@@ -6,7 +6,7 @@ Kod u skladištu je podeljen na JFreesteel biblioteku (u direktorijumu /jfreeste
 <img src="http://jfreesteel.devbase.net/static/images/screens/ubuntu_step6.png" />
 <br/>
 
-Zakpre možete poslati na e-adresu grakic@devbase.net ili kao pull request kroz <a href="https://github.com/grakic/jfreesteel">GitHub</a>. Pogledajte stranice [[GitWorkflow]] i [[CodeStyle]]. Kopiju koda pravite naredbom:
+Zakpre možete poslati na e-adresu grakic@devbase.net ili kao pull request kroz <a href="https://github.com/grakic/jfreesteel">GitHub</a>. Pogledajte stranice [[GitWorkflow]] i [[CodeStyle]], a za komentare na kod [[CodeReview]]. Kopiju koda pravite naredbom:
 
     git clone git://github.com/grakic/jfreesteel.git
 
