@@ -22,7 +22,7 @@ Zatim podesite promenljive okruženja JAVA_HOME, M2_HOME, MAVEN_HOME i PATH [pre
     JAVA_HOME  C:\Program Files\Java\jdk... (putanja instalacije Oracle JDK)
     M2_HOME    C:\Program Files\Apache\maven
     MAVEN_HOME C:\Program Files\Apache\maven
-    PATH       dodajte %M2_HOME%\bin u listu razdvojeno ; (tačka zapeta)
+    PATH       dodajte %M2_HOME%\bin u listu razdvojeno sa ; (tačka zapeta)
 
 Otvorite terminal (npr. Power Shell ili Command Prompt) i proverite instalaciju:
 
