@@ -6,9 +6,11 @@ Kod u skladištu je podeljen na JFreesteel biblioteku (u direktorijumu /jfreeste
 <img src="http://jfreesteel.devbase.net/static/images/screens/ubuntu_step6.png" />
 <br/>
 
-Zakpre možete poslati na e-adresu grakic@devbase.net ili kao pull request kroz <a href="https://github.com/grakic/jfreesteel">GitHub</a>, pogledati  stranicu [[GitWorkflow]] i [[CodeStyle]]. Kopiju koda pravite naredbom: <tt>git clone git://github.com/grakic/jfreesteel.git</tt>.
+Zakpre možete poslati na e-adresu grakic@devbase.net ili kao pull request kroz <a href="https://github.com/grakic/jfreesteel">GitHub</a>. Pogledajte stranice [[GitWorkflow]] i [[CodeStyle]]. Kopiju koda pravite naredbom:
 
-<h3>Kompajliranje</h3>
+    git clone git://github.com/grakic/jfreesteel.git
+
+<h3>Uputstvo za kompajliranje</h3>
 Projekat koristi Maven. U korenskoj fascikli definisan je meta-projekat `jfreesteel-project`, biblioteka se nalazi u `jfreesteel`, a aplikacija i aplet u svojim nezavisnim projektima.
 
 <h4>Pročitajte [[Kako da kompajliram program?|Kako da kompajliram program?]]</h4>
