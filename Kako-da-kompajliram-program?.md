@@ -7,6 +7,8 @@ Za prevođenje programa na bilo kom sistemu (Windows, GNU/Linux, OSX) potrebno j
 
 [Apache Maven](https://maven.apache.org/download.cgi)
 
+Napomena: Umesto posebne instalacije JDK i Mavena i rada u terminalu, mnogi programeri koriste integrisano razvojno okruženje kao što su Eclipse, NetBeans ili IntelliJ IDEA. Za kompilaciju programa, u razvojnom okruženju treba uvesti maven meta-projekat jfreesteel, a zatim koristiti opcije za kompilaciju i pokretanje programa eidviewer iz samog okruženja. To uglavnom omogućava brži ciklus izmena-kompilacija-testiranje.
+
 ## Priprema za Microsoft Windows
 Instalirajte Oracle JDK. Preuzmite Binary ZIP distribuciju mavena i raspakujte je npr. u `C:\Program Files\Apache\maven`
 
@@ -49,8 +51,4 @@ Izrada Windows instalacije je opcioni korak za koji prethodno treba instalirati 
 
 Rezultat će biti sačuvan kao `eidviewer/target/jfreesteel-eidviewer-1.1-unsigned.exe`.
 
-Ukoliko naredbu pokrenete nad meta-projektom, aplet iz projekta eidapplet očekuje da prethodno [napravite samopotpisani sertifikat](https://github.com/grakic/jfreesteel/blob/master/eidapplet/README.signing) kojim će aplet biti potpisan.
-
-### Napomena
-
-Umesto posebne instalacije JDK i Mavena, može se koristiti neko integrisano razvojno okruženje kao što su Eclipse, NetBeans ili IntelliJ IDEA. U razvojnom okruženju najpre treba uvesti maven meta-projekat jfreesteel, a zatim koristiti opcije za kompilaciju i pokretanje iz samog okruženja. To uglavnom omogućava brži ciklus izmena-kompilacija-testiranje.
+Ukoliko naredbu `install` pokrenete nad meta-projektom, aplet iz projekta eidapplet očekuje da prethodno [napravite samopotpisani sertifikat](https://github.com/grakic/jfreesteel/blob/master/eidapplet/README.signing) kojim će aplet biti potpisan.
