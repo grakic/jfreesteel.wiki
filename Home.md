@@ -7,9 +7,10 @@ Kod u skladištu je podeljen na JFreesteel biblioteku (u direktorijumu /jfreeste
 <br/>
 
 Zakpre možete poslati na e-adresu grakic@devbase.net ili kao pull request kroz <a href="https://github.com/grakic/jfreesteel">GitHub</a>, pogledati  stranicu [[GitWorkflow]] i [[CodeStyle]]. Kopiju koda pravite naredbom: <tt>git clone git://github.com/grakic/jfreesteel.git</tt>.
-Git skladište je dostupno i kroz <a href="https://gitorious.org/freesteel">Gitorious</a>.
 
-Naredbom <tt>mvn install</tt> uz instalirane JDT i Maven u direktorijumu /jfreesteel/target ćete dobiti jfreesteel.jar paket biblioteke, a u /eidviewer/target eidviewer.jar aplikaciju sa njenim zavisnostima u /eidviewer/target/dependency/.
+Kompajlirajte biblioteku i program koristeći JDK i Maven. Više na strani [[Kako da kompajliram program?|Kako da kompajliram program?]].
+
+U direktorijumu jfreesteel/target dobićete jfreesteel.jar paket biblioteke, a u eidviewer/target eidviewer.jar aplikaciju sa svim njenim zavisnostima u direktorijumu eidviewer/target/dependency/.
 
 Da biste uspešno kompajlirali eidapplet potrebno je da obezbedite lokalni Maven artifakt za vezu Java apleta i JavaScripta. Takođe potreban vam je sertifikat kojim se potpisuje aplet, a možete koristiti i samopotpisani sertifikat. Uputstva su u <a href="https://github.com/grakic/jfreesteel/blob/master/eidapplet/README.javascript">/eidapplet/README.javascript</a> i <a href="https://github.com/grakic/jfreesteel/blob/master/eidapplet/README.signing">/eidapplet/README.signing</a>. Pročitajte ih detaljno i kompajliranje neće biti komplikovano. Primer korišćenja apleta je dat u datoteci <a href="https://github.com/grakic/jfreesteel/blob/master/eidapplet/eidapplet-demo.html">/eidapplet/eidapplet-demo.html</a>.
 
