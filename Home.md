@@ -17,7 +17,9 @@ U korenskoj fascikli definisan je meta-projekat `jfreesteel-project`, biblioteka
 
 <h4>Pročitajte [[Kako da kompajliram program?|Kako da kompajliram program?]]</h4>
 
-Za detalje o kodu pogledajte [[CodeReview]], a korisni će biti i slajdovi <a href="https://speakerdeck.com/u/grakic/p/jfreesteel-citanje-elektronske-licne-karte-u-javi">JFreesteel - čitanje elektronske lične karte u Javi</a>. Kratko uputstvo o korišćenju API-a se nalazi u <a href="https://github.com/grakic/jfreesteel/blob/master/README.md">README datoteci</a>.
+Za detalje o kodu pogledajte [[CodeReview]], a korisni će biti i slajdovi <a href="https://speakerdeck.com/u/grakic/p/jfreesteel-citanje-elektronske-licne-karte-u-javi">JFreesteel - čitanje elektronske lične karte u Javi</a>.
+
+Kratko uputstvo o korišćenju API-a se nalazi u <a href="https://github.com/grakic/jfreesteel/blob/master/README.md">README datoteci</a>.
 
 <p>&nbsp;</p>
 
@@ -29,13 +31,13 @@ Na adresi: <a href="http://jfreesteel.devbase.net">http://jfreesteel.devbase.net
 <h2>Napomena o sigurnosti</h2>
 Aplikacija i biblioteka čitaju samo javno dostupne podatke tako da ne mogu zaključati ili na drugi način oštetiti ličnu kartu. Ova tvrdja je data u dobroj nameri, ali je ograničena nepostojanjem bilo kakve garancije na rad programa i biblioteke kako je već navedeno u GNU LGPLv3 i GNU AGPLv3 licencama.
 
-Čitanje lične karte ne treba da bude sredstvo autentifikacije, zlonamerni korisnik može da priredi i pošalje proizvoljne podatke aplikaciji, da koristi virtuelni PC/SC terminal ili da podatke upiše u praznu pametnu karticu. Čitanje lične karte je pogodno za unos podataka, kada treba brzo i zgodno preneti podatke iz lične karte u neku aplikaciju.
+Čitanje lične karte ne treba da bude sredstvo autentifikacije, zlonamerni korisnik može da priredi i pošalje proizvoljne podatke aplikaciji, da koristi virtuelni PC/SC terminal ili da podatke upiše u praznu pametnu karticu. U svakom slučaju čitanje lične karte, kako je implementirano u biblioteci, je sasvim pogodno za unos podataka, kada treba brzo i zgodno preneti podatke iz lične karte u neku aplikaciju.
 
-Integritet očitanih podataka moguće je proveriti proverom elektronskog potpisa podataka koji se takođe nalazi na ličnoj karti. Zvanična aplikacija Čelik+ omogućava ovu funkciju ali ona nije implementirana u JFreesteel biblioteci. Ovo se nalazi u spisku ideja za budući razvoj i bilo bi lepo kada bi bilo podržano u biblioteci.
+Integritet očitanih podataka moguće je proveriti proverom elektronskog potpisa podataka koji se takođe nalazi na ličnoj karti. Zvanična aplikacija Čelik+ omogućava ovu funkciju ali ona nije implementirana u JFreesteel biblioteci. Ovo se nalazi u spisku ideja za budući razvoj i bilo bi lepo kada bi bilo podržano u biblioteci. Čak i sa proverom integriteta očitavanje ne bi bilo pouzdano sredstvo autentikacije.
 
-Autentikacija korisnika može da se obavi pomoću para ključeva i nekvalifikovanog elektronskog sertifikata za autentikaciju koji se nalazi na ličnoj karti (tzv. prijava klijentskim sertifikatom). Postoji problem da se kod ličnih karata sa Apollo OS-om privatni ključ koji odgovara nekvalifikovanom sertifikatu može iskopirati van kartice. To je relativno mali rizik, ali ga treba biti svestan.
+Autentikacija korisnika može da se obavi pomoću para ključeva i nekvalifikovanog elektronskog sertifikata za autentikaciju koji se nalazi na ličnoj karti (tzv. prijava klijentskim sertifikatom). Postoji problem da se kod ličnih karata sa Apollo OS-om privatni ključ koji odgovara nekvalifikovanom sertifikatu može iskopirati van kartice. To je relativno mali rizik, ali treba ga biti svestan.
 
-Privatni ključ iz para ključeva koji odgovara kvalifikovanom elektronskom sertifikatu za elektronski potpis je bezbedno upisan na karticu, ali prema standardima njega ne treba koristiti za autentikaciju jer se tako korisnik može navesti da elektronski potpiše neki dokument mimo namere.
+Privatni ključ iz para ključeva koji odgovara kvalifikovanom elektronskom sertifikatu za elektronski potpis je bezbedno upisan na karticu, ali prema standardima njega ne treba koristiti za autentikaciju jer se tako korisnik može navesti da elektronski potpiše neki dokument mimo svoje namere.
 
 <p>&nbsp;</p>
 
