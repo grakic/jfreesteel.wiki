@@ -2,6 +2,8 @@
 
 Za prevođenje programa na bilo kom sistemu (Windows, GNU/Linux, OSX) potrebno je instalirati java razvojno okruženje (npr. Oracle JDK) i Apache Maven. Izvorni kod možete da kompajlirate na bilo kom sistemu, a dobijeni rezultat će raditi na svim - nema potrebe da posebno kompajlirate za Windows i za na primer GNU/Linux.
 
+Projekat koristi Maven. U korenskoj fascikli definisan je meta-projekat `jfreesteel-project`, biblioteka se nalazi u `jfreesteel`, a aplikacija i aplet su u svojim odvojenim projektima.
+
 <p>&nbsp;</p>
 ## Linkovi
 [Oracle JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
