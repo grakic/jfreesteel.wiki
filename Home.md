@@ -11,7 +11,9 @@ Zakpre možete poslati na e-adresu grakic@devbase.net ili kao pull request kroz 
     git clone git://github.com/grakic/jfreesteel.git
 
 <h3>Uputstvo za kompajliranje</h3>
-Projekat koristi Maven. U korenskoj fascikli definisan je meta-projekat `jfreesteel-project`, biblioteka se nalazi u `jfreesteel`, a aplikacija i aplet u svojim nezavisnim projektima.
+Projekat koristi Maven.
+
+U korenskoj fascikli definisan je meta-projekat `jfreesteel-project`, biblioteka se nalazi u `jfreesteel`, a aplikacija i aplet u svojim nezavisnim projektima.
 
 <h4>Pročitajte [[Kako da kompajliram program?|Kako da kompajliram program?]]</h4>
 
