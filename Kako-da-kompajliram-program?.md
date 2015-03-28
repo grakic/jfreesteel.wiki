@@ -45,10 +45,14 @@ Ovo će kompajlirati kod u `eidviewer/target/eidviewer-1.1.jar` koji možete odm
 
 ### Instalacija (setup.exe)
 
-Izrada Windows instalacije je opcioni korak za koji prethodno treba instalirati još i [NSIS](http://nsis.sourceforge.net/Download). Pređite u fasciklu eidviewer i koristite naredbu
+Izrada Windows instalacije je opcioni korak za koji prethodno treba instalirati još i [NSIS](http://nsis.sourceforge.net/Download) i koristite naredbu
 
     mvn install
 
 Rezultat će biti sačuvan kao `eidviewer/target/jfreesteel-eidviewer-1.1-unsigned.exe`.
 
-Ukoliko naredbu `install` pokrenete nad meta-projektom, aplet iz projekta eidapplet očekuje da prethodno [napravite samopotpisani sertifikat](https://github.com/grakic/jfreesteel/blob/master/eidapplet/README.signing) kojim će aplet biti potpisan.
+### eidapplet projekat
+
+Za uspešno prevođenje projekta eidapplet (naredba `package`) potrebno je da obezbedite lokalni Maven artifakt za vezu Java apleta i JavaScripta <a href="https://github.com/grakic/jfreesteel/blob/master/eidapplet/README.javascript">prema uputstvu</a>. 
+
+Naredba `install` zahteva da prethodno [napravite samopotpisani sertifikat](https://github.com/grakic/jfreesteel/blob/master/eidapplet/README.signing) kojim će aplet biti potpisan.
