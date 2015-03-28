@@ -1,6 +1,6 @@
 <p>&nbsp;</p>
 <hr/>
-Kod u skladištu je podeljen na JFreesteel biblioteku (u direktorijumu /jfreesteel) i GUI aplikaciju eIdViewer koja koristi biblioteku (u direktorijumu /eidviewer). Tu je i [[Java aplet|EidApplet]] koji omogućava čitanje lične karte iz JavaScripta (u direktorijumu /eidapplet). Biblioteka i aplet su objavljeni pod GNU LGPLv3 slobodnom licencom. Aplikacija je objavljena pod GNU Affero GPLv3 licencom pošto koristi iText biblioteku.
+Kod u skladištu je podeljen na JFreesteel biblioteku (u direktorijumu /jfreesteel) i GUI aplikaciju eIdViewer koja koristi biblioteku (u direktorijumu /eidviewer). Tu je i [[Java aplet|EidApplet]] koji omogućava čitanje lične karte iz JavaScripta (u direktorijumu /eidapplet). Biblioteka i aplet su objavljeni pod GNU LGPLv3 slobodnom licencom. Aplikacija je objavljena pod GNU Affero GPLv3 licencom pošto koristi iText biblioteku za izradu PDF izveštaja.
 
 <br/>
 <img src="http://jfreesteel.devbase.net/static/images/screens/ubuntu_step6.png" />
@@ -46,8 +46,8 @@ Privatni ključ iz para ključeva koji odgovara kvalifikovanom elektronskom sert
 Ako želite da pripomognete razvoj, evo nekih ideja:
 <ul>
 <li><a href="https://github.com/grakic/jfreesteel/issues/1">Issue #1</a> Pronaći gde se čuva elektronski potpis podataka na ličnoj karti (verovatno PKCS7 format) i implementirati kontrolu tog potpisa iz biblioteke i aplikacije. <a href="http://www.e-contract.be/sites/commons-eid/commons-eid-consumer/apidocs/be/fedict/commons/eid/consumer/BeIDIntegrity.html">Commons eID - BeIDIntegrity</a> ima i poseban API u kome čita podatke sa proverom, što je zanimljiv uz funkcije koje bi radile samo proveru.</li>
-<li>[[FreesteelApplet]] - pristup podacima sa lične karte iz veb aplikacija</li>
 <li>Dokumentovati nepoznate tagove <tt>0x628</tt> i <tt>0x629</tt> u strukturi adrese prebivališta, ako se oni uopšte koriste. Ako imate ove podatke zapisane u ličnoj karti pošaljite dopunu ili samo opišite gde je šta.</li>
+<li>Zameniti upotrebu iTexta sa Apache PDFBox bibliotekom u aplikaciji kako bi ceo projekat mogao da bude objavljen pod GNU LGPL licencom</a>
 <li>Implementirati asinhroni neblokirajući interfejs za čitanje podataka čije naznake postoje u komentarisanom delu <a href="https://github.com/grakic/jfreesteel/blob/master/jfreesteel/src/main/java/net/devbase/jfreesteel/EidCard.java">EidCard.java</a></li>
 <li>Testirati i ispraviti greške u slučaju kada se biblioteka koristi sa više ReaderListenera istovremeno. Ovo će verovatno zahtevati refaktorisanje u jednu nit koja pristupa kartici (neki card transmit queue) i listenere kao klijente. To bi trebalo da spreči sve blokade iako se i sada koristi beginExclusive/endExclusive u kodu i omogući propisnu implementaciju neblokirajućeg interfejsa. Takođe ovo je bitno za mogućnost poziva čitanja iz Runnable callbackova kada se implementira GUI aplikacija.</li>
 <li>Proveriti najbolji način za dodavanje palete alatki (engl. toolbar) u GUIPanel, za sada je to omogućeno nasleđivanjem panela i postavkom iz konstruktora. Primer postoji u EidViewerPanel konstrukturu u <a href="https://github.com/grakic/jfreesteel/blob/master/eidviewer/src/main/java/net/devbase/jfreesteel/viewer/EidViewer.java">EidViewer.java</a></li>
@@ -58,7 +58,7 @@ Ako želite da pripomognete razvoj, evo nekih ideja:
 <li>Pouzdana provera godišta na vebu bez otkrivanja identiteta. Pouzdan servis koji očitava LK kroz aplet i proverom potpisa podataka sa LK utvrđuje da je validna. Iako teorijski može, ovaj servis ne očitava identitet, a pozivaocu servisa samo saopštava status provere.</li>
 <li>Sastaviti dokumentaciju o biblioteci, popularisati slobodnu biblioteku pod GNU LGPLv3 u domaćoj Java zajednici</li>
 <li>Napisati <a href="https://github.com/grakic/jfreesteel/wiki/EidCard">viki članak</a> koji dokumentuje strukturu podataka na kartici</li>
-<li>Ne bi bilo loše, ako je moguće naravno, da podaci mogu da se kopiraju; negde mi treba JMBG, pa da ga ne bih kucao selektujem JMBG iz GUIa i kopiram. Da iole znam programiranje, rado bih se uključio u projekta. -- <a href="http://blog.goranrakic.com/archives/2011/01/gui_za_citac_licne_karte_provirivanje.html">Neky</a></li>
+<li>Ne bi bilo loše da podaci iz aplikacije mogu da se kopiraju; negde mi treba JMBG, pa da ga ne bih kucao selektujem JMBG iz GUIa i kopiram. Da iole znam programiranje, rado bih se uključio u projekta. -- <a href="http://blog.goranrakic.com/archives/2011/01/gui_za_citac_licne_karte_provirivanje.html">Neky</a></li>
 <li>…</li>
 </ul>
 <p>&nbsp;</p>
