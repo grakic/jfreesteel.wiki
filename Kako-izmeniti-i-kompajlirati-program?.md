@@ -25,7 +25,7 @@ Otvorite terminal (npr. Power Shell ili Command Prompt) i proverite instalaciju:
     mvn –version
 
 ## Priprema za GNU/Linux
-Koristeći pakete distribucije instalirajte Oracle JDK ili OpenJDK razvojni paket (`default-jdk` ili `java-1.8.0-openjdk-devel`) i maven. Za izradu Windows instalacije (setup.exe) instalirajte i `nsis`. Proverite  instalaciju istim naredbama kao za Windows.
+Koristeći pakete distribucije instalirajte Oracle JDK ili OpenJDK razvojni paket (Za Debian/Ubuntu paket `default-jdk` ili `java-1.8.0-openjdk-devel` za Fedora distribuciju) i paket `maven`. Za izradu Windows instalacije (setup.exe) instalirajte još i paket `nsis`. Proverite  instalaciju istim naredbama kao za Windows.
 
 ## Priprema za OSX
 
@@ -43,7 +43,7 @@ Ovo će kompajlirati kod u `eidviewer/target/eidviewer-1.1.jar` koji možete odm
     java -jar eidviewer-1.1.jar
 
 
-### Instalacija (setup)
+### Instalacija (setup.exe)
 
 Izrada Windows instalacije je opcioni korak za koji prethodno treba instalirati još i [NSIS](http://nsis.sourceforge.net/Download). Pređite u fasciklu eidviewer i koristite naredbu
 
