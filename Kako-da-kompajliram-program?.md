@@ -2,7 +2,7 @@
 
 Za prevođenje programa na bilo kom sistemu (Windows, GNU/Linux, OSX) potrebno je instalirati java razvojno okruženje (npr. Oracle JDK) i Apache Maven. Izvorni kod možete da kompajlirate na bilo kom sistemu, a dobijeni rezultat će raditi na svim - nema potrebe da posebno kompajlirate za Windows i za na primer GNU/Linux.
 
-Projekat koristi Maven. U korenskoj fascikli definisan je meta-projekat `jfreesteel-project`, biblioteka se nalazi u `jfreesteel`, a aplikacija i aplet su u svojim odvojenim projektima.
+U korenskoj fascikli definisan je meta-projekat `jfreesteel-project`, biblioteka se nalazi u `jfreesteel`, a aplikacija i aplet su u svojim odvojenim projektima. Za uspešno kompajliranje apleta neophodni su dodatni koraci kako je navedeno ispod.
 
 <p>&nbsp;</p>
 ## Linkovi
@@ -37,14 +37,13 @@ Instalirajte Oracle JDK i raspakujte maven arhivu. Podesite promenljive po uzoru
 
 <p>&nbsp;</p>
 ## Kompajliranje
-U terminalu pređite u fasciklu projekta jfreesteel (korenski folder) i kucajte
+U terminalu pređite u fasciklu meta-projekta (korenska fascikla) i kucajte
 
     mvn package
 
-Ovo će kompajlirati kod u `eidviewer/target/eidviewer-1.1.jar` koji možete odmah da pokrenete iz fascikle target naredbom
+Naredba će kompajlirati kod biblioteke u `jfreesteel/target/jfreesteel-*.jar` koju možete da uvezete u svoje sopstvene projekte kao zavisnost. Naredba će takođe kompajlirati aplikaciju `eidviewer-*.jar` u `eidviewer/target` koju odatle možete odmah i da pokrenete naredbom, npr:
 
     java -jar eidviewer-1.1.jar
-
 
 <p>&nbsp;</p>
 #### Instalacija (setup.exe)
