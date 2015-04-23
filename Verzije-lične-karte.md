@@ -2,13 +2,13 @@ Sledeći tekst je preuzet iz dokumentacije aplikacije [Čelik+ 1.2.1.0](http://c
 
 Postoje dve verzije lične karte, koje su po sadržaju slične, ali imaju i izvesne razlike.
 
-Stara lična karta: 
+### Stara lična karta: 
 - Datum izdavanja nije kasniji od 18.8.2014. 
 - Sadrži tri bloka potpisa: fiksni podaci, promenljivi podaci, i u posebnom bloku fotografija.
 - Sadrži najmanje dva, a najviše tri sertifikata koji se mogu pročitati sa kartice: jedan do dva korisnička sertifikata (obavezno -nekvalifikovani sertifikat- za šifrovanje/klijentsku prijavu i opciono kvalifikovani sertifikat za elektronski potpis), i jedan sertifikat izdavača potpisnika. 
 - Ima ograničenja za dužinu lozinke, koja može biti najmanje 5, a najviše 16 znakova. 
 
-Nova lična karta: 
+### Nova lična karta: 
 - Datum izdavanja je posle 18.8.2014. 
 - Sadrži dva bloka potpisa: potpis fiksnih podataka i potpis promenljivih podataka. Fotografija vlasnika učestvuje u bloku potpisa fiksnih podaka.
 - Sadrži najmanje jedan, a najviše dva sertifikata koji se mogu pročitati sa kartice, i oba pripadaju vlasniku kartice. 
