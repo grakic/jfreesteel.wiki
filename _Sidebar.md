@@ -4,6 +4,10 @@
 
 <br>
 
+[[Verzije lične karte]]
+
+<br>
+
 [[Uputstvo za kompajliranje|Kako da kompajliram program?]]
 
 [[Java aplet|EidApplet]]
