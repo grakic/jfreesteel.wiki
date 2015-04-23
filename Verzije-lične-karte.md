@@ -5,7 +5,7 @@ Postoje dve verzije lične karte, koje su po sadržaju slične, ali imaju i izve
 ### Stara lična karta: 
 - Datum izdavanja nije kasniji od 18.8.2014. 
 - Sadrži tri bloka potpisa: fiksni podaci, promenljivi podaci, i u posebnom bloku fotografija.
-- Sadrži najmanje dva, a najviše tri sertifikata koji se mogu pročitati sa kartice: jedan do dva korisnička sertifikata (obavezno -nekvalifikovani sertifikat- za šifrovanje/klijentsku prijavu i opciono kvalifikovani sertifikat za elektronski potpis), i jedan sertifikat izdavača potpisnika. 
+- Sadrži najmanje dva, a najviše tri sertifikata koji se mogu pročitati sa kartice: jedan do dva korisnička sertifikata (obavezno _nekvalifikovani sertifikat_ za šifrovanje i klijentsku prijavu i opciono drugi kvalifikovani sertifikat za elektronski potpis ukoliko je korisnik tražio izdavanje kvalifikovanog sertifikata), i jedan sertifikat izdavača potpisnika. 
 - Ima ograničenja za dužinu lozinke, koja može biti najmanje 5, a najviše 16 znakova. 
 
 ### Nova lična karta: 
