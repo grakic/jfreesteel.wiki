@@ -2,6 +2,8 @@
 <hr/>
 Kod u skladištu je podeljen na JFreesteel biblioteku (u direktorijumu /jfreesteel) i GUI aplikaciju eIdViewer koja koristi biblioteku (u direktorijumu /eidviewer). Tu je i [[Java aplet|EidApplet]] koji omogućava čitanje lične karte iz JavaScripta (u direktorijumu /eidapplet). Biblioteka i aplet su objavljeni pod GNU LGPLv3 slobodnom licencom. Aplikacija je objavljena pod GNU Affero GPLv3 licencom pošto koristi iText biblioteku za izradu PDF izveštaja.
 
+Komercijalna podrška je dostupna, za kontakt pogledajte <a href="http://devbase.net">DEVBASE IT KONSALTING</a>.
+
 <br/>
 <img src="http://jfreesteel.devbase.net/static/images/screens/ubuntu_step6.png" />
 <br/>
