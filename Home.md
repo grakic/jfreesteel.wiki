@@ -1,5 +1,15 @@
-<p>&nbsp;</p>
+> **Tražite gotovu aplikaciju?**
+>  
+> Krajnjim korisnicima koji žele samostalnu desktop aplikaciju preporučuje se **[Baš Čelik](https://github.com/ubavic/bas-celik)**.
+>  
+> Baš Čelik podržava:
+> - elektronsku ličnu kartu (eID)
+> - zdravstvenu karticu
+> - saobraćajnu dozvolu
+> - SmartBox emulaciju za ePorezi (uz [srb-id-pkcs11](https://github.com/ubavic/srb-id-pkcs11) PKCS#11 modul)
+
 <hr/>
+<p>&nbsp;</p>
 Kod u skladištu je podeljen na JFreesteel biblioteku (u direktorijumu /jfreesteel) i GUI aplikaciju eIdViewer koja koristi biblioteku (u direktorijumu /eidviewer). Tu je i [[Java aplet|EidApplet]] koji omogućava čitanje lične karte iz JavaScripta (u direktorijumu /eidapplet). Biblioteka i aplet su objavljeni pod GNU LGPLv3 slobodnom licencom. Aplikacija je objavljena pod GNU Affero GPLv3 licencom pošto koristi iText biblioteku za izradu PDF izveštaja.
 
 Za kontakt u vezi komercijalne podrške posetite <a href="http://devbase.net">DEVBASE IT KONSALTING</a>.
